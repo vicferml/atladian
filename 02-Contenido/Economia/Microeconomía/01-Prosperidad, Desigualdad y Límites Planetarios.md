@@ -1,7 +1,11 @@
 ##### 1.1 Prefacio
-En el siglo XIV la brecha entre ricos y pobres en cualquier región del mundo es más significativa que la diferencia de situación económica entre las mismas regiones. Hay diferentes situaciones para las clases: Realeza y súbditos, lores feudales y siervos, esclavos y sus dueños o mercantes y marineros que transportan mercancía. Las posibilidades económicas dependían de en qué situación económica se encontraban los progenitores y del género. La diferencia entre tal época y el siglo XXI es que antes no importaba mucho en dónde se nacía, o sea, el mundo era mucho mas *plano*.
-En muchos sentidos, las personas tienen más seguridades y comodidades ahora que antes: medicina, alimento, etc. Pero para varios estándares, existe la pobreza.
+Durante el siglo XIV, las regiones del mundo presentaban condiciones económicas similares. La desigualdad de riqueza dentro de cada sociedad eran mucho más significativa que las diferencias de situación económica entre las regiones.
 
+La posición socioeconómica de las personas estaba determinada por su origen familiar, género y condición social, con marcadas diferencias entre los distintos grupos sociales, como la realeza y sus súbditos, los señores feudales y sus siervos, los esclavos y sus propietarios, o los comerciantes y marineros dedicados al transporte de mercancías.
+
+A diferencia de lo que ocurre en el siglo XXI, el lugar de nacimiento tenía una menor influencia sobre las oportunidades económicas de una persona a escala mundial. En este sentido, la economía global era considerablemente más homogénea entre regiones, aunque profundamente desigual dentro de cada sociedad.
+
+Con el transcurso de los siglos, el desarrollo económico y tecnológico ha permitido mejorar significativamente las condiciones de vida. Actualmente, una proporción mucho mayor de la población tiene acceso a servicios de salud, alimentación, vivienda y otras comodidades que anteriormente eran de acceso limitado. No obstante, para varios estándares de calidad de vida, estos avances no han eliminado la pobreza ni las desigualdades económicas.
 
 # 1.2
 
