@@ -24,15 +24,12 @@ En algunas economías, particularmente China e India, las mejoras sustanciales e
 La figura muestra que el crecimiento económico no ocurrió de manera uniforme entre paises. Comprender las diferencias del ritmo y causas, ha sido objeto de estudio de economistas. Entre los primeros pensadores que abordaron este tema, destaca [[Adam Smith]], considerado uno de los fundadores de la economía moderna, quien publicó en 1776 su obra *An Inquiry Into the Nature and Causes of the Wealth of Nations* (*La riqueza de las Naciones)*.
 
 # 1.3 Cambio Climático
-
-Usar el PIB para medir los estándares de calidad de vida ignora la importancia del medioambiente, 
+Utilizar el PIB como medida del nivel de vida ignora la importancia del medioambiente para el bienestar presente y futuro.
 
 ![[Pasted image 20260717172654.png]]*Fig. 1-2[^2]*
 
-
 Luego de mantenerse relativamente estables los niveles de $CO_{2}$ atmosféricos, durante los siglos XX y XXI se tiene un aumento en la cantidad y estos han traído cambios perceptibles en las temperaturas promedio.
 Se puede ver que los gráficos de PIB per cápita y el $CO_{2}$ atmosférico han aumentado en conjunto. También se tiene que, en promedio, los países más ricos tienen una mayor emisión de $CO_{2}$ per cápita.
-
 
 # 1.4 - Desigualdad en ingreso global
 En la historia, antes de la tendencia al crecimiento de la riqueza global, algunas personas eran ricas para los estándares de sus días, pero la mayoría de las personas vivían en extrema pobreza. Esto es, personas que no pueden satisfacer sus necesidades básicas de: nutrición, refugio adecuadamente calefaccionado, acceso a electricidad (por lo tanto a luz en las noches) y acceso limitado a educación y salud.
