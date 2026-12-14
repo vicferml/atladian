@@ -18,7 +18,9 @@ Según la figura, el PIB per cápita permaneció relativamente estable hasta cie
 - Para Inglaterra el crecimiento fue mas 'suave', empezando alrededor del 1650.
 - En Japón se tuvo un crecimiento desde 1870 aproximadamente.
 - Mientras que en India y China comenzó en la segunda mitad del siglo XX.
+
 En algunas economías, particularmente China e India, las mejoras sustanciales en los niveles de vida comenzaron después de períodos marcados por el dominio colonial o la intervención de potencias europeas.
+
 La figura muestra que el crecimiento económico no ocurrió de manera uniforme entre paises. Comprender las diferencias del ritmo y causas, ha sido objeto de estudio de economistas. Entre los primeros pensadores que abordaron este tema, destaca [[Adam Smith]], considerado uno de los fundadores de la economía moderna, quien publicó en 1776 su obra *An Inquiry Into the Nature and Causes of the Wealth of Nations* (*La riqueza de las Naciones)*.
 
 # 1.3 Cambio Climático
