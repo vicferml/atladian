@@ -7,15 +7,19 @@ A diferencia de lo que ocurre en el siglo XXI, el lugar de nacimiento tenía una
 
 Con el transcurso de los siglos, el desarrollo económico y tecnológico ha permitido mejorar significativamente las condiciones de vida. Actualmente, una proporción mucho mayor de la población tiene acceso a servicios de salud, alimentación, vivienda y otras comodidades que anteriormente eran de acceso limitado. No obstante, para varios estándares de calidad de vida, estos avances no han eliminado la pobreza ni las desigualdades económicas.
 
-# 1.2
+# 1.2 Crecimiento Histórico de los Niveles de Vida
 
-Los estándares de vida han aumentado en el tiempo y en algunos países ha aumentado mucho más. El [[Producto Interno Bruto (PIB-GDP)]] permite comparar los estándares de vida entre países, al tomarlo y dividirlo por la cantidad de población, teniendo el [[PIB per cápita]].
+A lo largo de la historia, los niveles de vida de la población han aumentado. Sin embargo, esta tendencia no ha ocurrido de manera uniforme entre los países, tanto en magnitud como en el momento en donde comenzó. Para comparar el nivel de vida en cada país, se utiliza el [[Producto Interno Bruto (PIB-GDP)]], este indicador mide el valor de los bienes y servicios producidos por una economía. Al tomar el PIB y dividirlo por la cantidad de población, se tiene el [[PIB per cápita]], lo que permite aproximar el nivel de vida promedio de sus habitantes y comparar los estándares de vida entre países. 
 
 ![[historys-hockey-stick-worldwide-historical-gross-domestic-product-percapita-1990 1.png]]
 *[^1]Fig 1.1* ^fig1-1
 
-La tendencia no es la misma para todos los países: Para Inglaterra el crecimiento fue mas 'suave', empezando alrededor del 1650; En Japón se tuvo un crecimiento desde 1870 aproximadamente; Mientras que en India y China comenzó en la segunda mitad del siglo XX. En algunas economías, incluyendo estas dos últimas, no hubo crecimiento si no hasta la independencia de colonias o de la interferencia por países de Europa.
-La figura ilustra que países crecen de manera diferente. La cuestión del ritmo y diferentes puntos de inicio, con países que que prosperan y otros que no, ha sido objeto de estudio de  economistas, como por ejemplo [[Adam Smith]], uno de los fundadores de la economía moderna, el cual nombra uno de sus libros *An Inquiry Into the Nature and Causes of the Wealth of Nations*.
+Según la figura, el PIB per cápita permaneció relativamente estable hasta ciertos períodos de tiempo, en donde algunas economías comenzaron a experimentar un crecimiento acelerado:
+- Para Inglaterra el crecimiento fue mas 'suave', empezando alrededor del 1650.
+- En Japón se tuvo un crecimiento desde 1870 aproximadamente.
+- Mientras que en India y China comenzó en la segunda mitad del siglo XX.
+En algunas economías, particularmente China e India, las mejoras sustanciales en los niveles de vida comenzaron después de períodos marcados por el dominio colonial o la intervención de potencias europeas.
+La figura muestra que el crecimiento económico no ocurrió de manera uniforme entre paises. Comprender las diferencias del ritmo y causas, ha sido objeto de estudio de economistas. Entre los primeros pensadores que abordaron este tema, destaca [[Adam Smith]], considerado uno de los fundadores de la economía moderna, quien publicó en 1776 su obra *An Inquiry Into the Nature and Causes of the Wealth of Nations* (*La riqueza de las Naciones)*.
 
 # 1.3 Cambio Climático
 
