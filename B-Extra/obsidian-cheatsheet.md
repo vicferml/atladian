@@ -27,7 +27,7 @@ Word Formatting, Lists & Blockquotes  | Links, Code Blocks, Tables & Footnotes |
 
 <em><strong>Quick Overview</em></strong> 
   
-  ``` 
+``` 
 # Heading 1
 
 ## Heading 2
