@@ -199,3 +199,10 @@ $$
 	\end{array}
 \right.
 $$
+
+# Comandos útiles
+
+Snippets personalizados de Latex Suite plugin:
+
+1. Elevar a número a elegir: ```rd```
+{trigger: "\\\\(${GREEK}|${SYMBOL}) rd", replacement: "\\[[0]]^{$0}$1", options: "rmA"},
