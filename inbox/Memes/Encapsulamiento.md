@@ -2,7 +2,7 @@
 El encapsulamiento oculta y restringe el acceso de los estados internos del objeto.
 Esto permite exponer solo lo necesario.
 
-![Pasted image 20260902144323](img/Pasted%20image%2020260902144323.png)
+![Pasted image 20260902144323](Pasted%20image%2020260902144323.png)
 
 La interfaz pública de Class está dada por los miembos con +.
 > Si Class implementara un trait, la interfaz del trait sería el contrato abstracto, mientras que la interfaz pública concreta es lo que efectivamente se expone al usar la clase.

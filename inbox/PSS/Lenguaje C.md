@@ -542,7 +542,7 @@ int *identificadorPuntero
 ```
 
 Un puntero se visualiza como:
-![Pasted image 20260821084540](img/Pasted%20image%2020260821084540.png)
+![Pasted image 20260821084540](Pasted%20image%2020260821084540.png)
 
 - Se puede tener el tamaño del puntero con `sizeof(puntero)`
 - Para tener la dirección de memoria a la que apunta `&puntero`
@@ -588,7 +588,7 @@ int a[5] = {1, 2, 3, 4, 5};
 ```
 el identificador utilizado se define como **un puntero** que almacena la dirección de memoria **del primer dato** del arreglo. En el caso anterior se define un puntero `a` que apunta a `1`.
 Para un arreglo `a` que almacena datos de tipo `double`:
-![Pasted image 20260821090818](img/Pasted%20image%2020260821090818.png)
+![Pasted image 20260821090818](Pasted%20image%2020260821090818.png)
 el puntero almacena la dirección del primer dato.
 
 Para acceder al primer valor del arreglo, se puede hacer de las formas:

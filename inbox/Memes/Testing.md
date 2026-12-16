@@ -209,7 +209,7 @@ override def equals(obj: Any): Boolean =
 En lenguajes antiguos, cuando un valor no existía o no se encontraba, se utilizaba un valor nulo `NULL`. Utilizar este valor induce un comportamiento propenso a errores, lo que puede causar fallas de seguridad y de sistemas.
 Para evitar utilizar `NULL` en Scala, se utiliza el tipo `Option`. Un `Option` es una estructura que envuelve un valor indicando explícitamente si este se encuentra presente con `Some` o si está ausente con `None`.
 Si un valor *puede faltar*, lo mejor es modelarlo como tipo `Option`. Así, el compilador obliga a tratar el caso de la ausencia de forma explícita.
-![Pasted image 20260830134433](img/Pasted%20image%2020260830134433.png)
+![Pasted image 20260830134433](Pasted%20image%2020260830134433.png)
 Con `Option` se devuelve:
 - `Some(valor)` si hay un valor.
 - `None` si no hay.
