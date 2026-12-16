@@ -1,4 +1,4 @@
-[Economía](../../A-Recursos/Imgs/Vects/Tags/Econom%C3%ADa.md)
+[Economía](Economía.md)
 
 04/08, Clase 1: Introducción
 Se introduce el concepto de **escasez**: Los recursos son limitados.

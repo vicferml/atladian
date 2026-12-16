@@ -1,6 +1,6 @@
 
 Petrucci cap 18.1
-[Química](../../../A-Recursos/Imgs/Vects/Tags/Qu%C3%ADmica.md)
+[Química](Química.md)
 Son reacciones en solución que forman un producto insoluble o precipitado
 	precipitado: sólido insoluble q se separa de la solución.
 
