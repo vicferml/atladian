@@ -38,7 +38,7 @@ $$
 donde $\vec{F}_{i}(\vec{x})$ son [[Campo Escalar|campos escalares]].
 
 *ejemplo:* los puntos de un disco plano que gira en sentido antihorario, con velocidad angular $\omega>0$ constante y de radio $r=1$, tiene como campos de velocidad:
-![[Pasted image 20250828111223.png#invert_B]]
+![Pasted image 20250828111223](img/Pasted%20image%2020250828111223.png#invert_b)
 
 $$
 \implies  \vec{v}(x,y,0)=-\omega y \hat{i} + \omega x \hat{j}+0\hat{k}
@@ -47,7 +47,7 @@ $$
 *Ejemplo 3*: Gravitación cerca de la tierra
 
 ## Integración en Curvas N-Dimensionales
-Para integrar en $\mathbb{R}^n$ se requiere un conjunto [[Jordan-medible]]. *Esto es equivalente a decir que el 'borde' tenga medida 0*, como por ejemplo: el volumen
+Para integrar en $\mathbb{R}^n$ se requiere un conjunto [Jordan-medible](../Jordan-medible.md). *Esto es equivalente a decir que el 'borde' tenga medida 0*, como por ejemplo: el volumen
 
 Se va a integrar una curva, pero una curva no tiene volumen, entonces, se define para poder continuar.
 
@@ -57,7 +57,7 @@ $$
 \Gamma=\vec{\gamma}([a,b])
 $$
 
-y $\vec{\gamma}:[a,b]\to \mathbb{R}^n$ se llama [[parametrización]] de $\Gamma$, donde
+y $\vec{\gamma}:[a,b]\to \mathbb{R}^n$ se llama [parametrización](../parametrizaci%C3%B3n.md) de $\Gamma$, donde
 $$
 \vec{\gamma}(t)=\left(\begin{matrix}
 \gamma_{1}(t) \\
@@ -66,7 +66,7 @@ $$
 \end{matrix}\right)
 = \gamma_{1}(t)e_{1}+\dots+\gamma_{n}(t)e_{n}
 $$
-así, se define una curva como un par $(\Gamma,\vec{\gamma})$ correspondiente al gráfico, y una [[parametrización]].
+así, se define una curva como un par $(\Gamma,\vec{\gamma})$ correspondiente al gráfico, y una [parametrización](../parametrizaci%C3%B3n.md).
 
 *obs:* No se indica siempre una curva con el par y su parametrización, si no que solamente se escribe $\vec{\gamma}$
 
@@ -75,7 +75,7 @@ $\vec{\gamma}_{1}(t)=(t^{2},t^{4}), \text{con }0\leq t\leq \sqrt{ 2 }$
 $\vec{\gamma}_{2}(t)=( (1+t),(1+t)^{2}), \text{ con }-1\leq t\leq 1$
 ambas representan el arco parabólico $y=x^{2}$ que va desde $(0,0) \to(2,4)$ 
 
-![[Pasted image 20250828111843.png#invert_B]]
+![Pasted image 20250828111843](img/Pasted%20image%2020250828111843.png#invert_b)
 
 - Una misma curva puede estar dadas por parametrizaciones distintas
 - Ambas van en la misma dirección: aumentan en el mismo sentido, no es la misma curva si no crecen en la misma dirección.
@@ -100,7 +100,7 @@ tienen la misma traza (la circunferencia $x^{2}+y^{2}=1$), pero la recorren de f
 - $\vec{\gamma}_{1}$ recorre la circunferencia 1 vez.
 - $\vec{\gamma}_{2}$ recorre la circunferencia 2 veces.
 
-### [[Curva cerrada]]
+### [Curva cerrada](Curva%20cerrada.md)
 Dada una curva $(\Gamma,\vec{\gamma})$, con los puntos $\vec{\gamma}(a)\text{ y}\; \vec{\gamma}(b)$ los puntos inicial  y final respectivamente, si:
 $$
 \vec{\gamma}(a)=\vec{\gamma}(b)
@@ -109,7 +109,7 @@ se dice que la **curva es cerrada**.
 
 - Si la curva vuelve al mismo punto, entonces es cerrada
 
-#### [[Curva simple]]
+#### [Curva simple](Curva%20simple.md)
 Dada una curva $(\Gamma,\vec{\gamma})$, si
 $$
 \begin{matrix}
@@ -122,7 +122,7 @@ entonces la ***la curva es simple***
 - Cuando la curva no se intersecta a sí misma, entonces la curva es simple (no hay nudos).
 
 ### [[Curva de Jordan]]
-***def:*** Una curva se llama **de jordan** si ella es [[Curva cerrada|cerrada]] y [[Curva simple|simple]].
+***def:*** Una curva se llama **de jordan** si ella es [cerrada](Curva%20cerrada.md) y [simple](Curva%20simple.md).
 
 ### [[Curva suave]]
 Recordemos que la derivada de una función $\gamma:[a,b]\to \mathbb{R}^{n}$ es:
@@ -138,7 +138,7 @@ $$
 $$
 
 *obs:* Para el conjunto $[a,b]$
-![[Pasted image 20250828112103.png#invert_B]]
+![Pasted image 20250828112103](img/Pasted%20image%2020250828112103.png#invert_b)
 $\vec{\gamma}'(a),\;\vec{\gamma}'(b)$ deben ser interpretadas como derivadas a la izquierda y derecha, respectivamente.
 
 ***def:*** Una curva es **suave (o de [[clase C1]])** si su parametrización $\vec{\gamma}:[a,b]\to \mathbb{R}^{n}$ es continuamente diferenciable, y además:
@@ -152,7 +152,7 @@ $$
 
 ### Suma de Curvas
 Las curvas se pueden concatenar:
-![[Pasted image 20250828112140.png#invert_B]]
+![Pasted image 20250828112140](img/Pasted%20image%2020250828112140.png#invert_b)
 Si $\vec{\gamma_{1}}:[a_{1},b_{1}],\; \vec{\gamma_{2}}:[a_{2},b_{2}]$ son parametrizaciones de $\Gamma_{1},\Gamma_{2}$ respectivamente, son clase $\mathcal{C}^{1}$ por tramos y cumplen que $\vec{\gamma}_{1}(b_{1})=\vec{\gamma}_{2}(a_{2})$ (coinciden en un punto), entonces:
 $$
 \vec{\gamma}:[a_{1},b_{1}+b_{2}-a_{2}]\to \mathbb{R}^{n}
@@ -176,7 +176,7 @@ $$
 \Gamma=\Gamma_{1}+\Gamma_{2}
 $$
 
-*obs:* una curva $\Gamma$ se dice [[Curva Seccionalmente Suave|seccionalmente suave]] si $\Gamma=\Gamma_{1}+\Gamma_{2}+\dots+\Gamma_{n}$, donde $\Gamma_{i}$ son suaves. O sea una curva es seccionalmente suave si se puede escribir como unión de curvas suaves.
+*obs:* una curva $\Gamma$ se dice [seccionalmente suave](Curva%20Seccionalmente%20Suave.md) si $\Gamma=\Gamma_{1}+\Gamma_{2}+\dots+\Gamma_{n}$, donde $\Gamma_{i}$ son suaves. O sea una curva es seccionalmente suave si se puede escribir como unión de curvas suaves.
 
 ##### Ejemplos curvas suaves
 ###### Ejemplo 1: Circunferencia
@@ -202,7 +202,7 @@ $$
 \vec{\gamma}'(t)=(0,0) \iff t=-2\pi,0,2\pi \\
 \end{align}
 $$
-![[Pasted image 20250828112530.png#invert_B]]
+![Pasted image 20250828112530](img/Pasted%20image%2020250828112530.png#invert_b)
 
 - Se sacan las 'puntas' y se secciona en 2 curvas $\Gamma_{1},\Gamma_{2}$
 
@@ -236,7 +236,7 @@ Dada una curva $\Gamma$ parametrizada por $\vec{\gamma}:[a,b] \to \mathbb{R}^{n}
 $$
 L_{p}(\Gamma)=\sum_{i=1}^{n}\lvert\lvert \vec{\gamma(t_{i})}-\vec{\gamma}(t_{{i-1}}) \rvert\rvert 
 $$
-![[Pasted image 20250828112711.png#invert_B]]
+![Pasted image 20250828112711](img/Pasted%20image%2020250828112711.png#invert_b)
 - Cuando se agregan puntos, se acerca a la longitud de la curva completa.
 
 Se dice que $\Gamma$ es **rectificable** si el conjunto $\{ L_{p}(\Gamma),P \text{ es una particion de }[a,b] \}$ es acotado superiormente.
@@ -295,7 +295,7 @@ Si se supone que la partícula se mueve a lo largo de una curva $\Gamma$ bajo la
 * Si $\Gamma$ es un desplazamiento rectilíneo dado por un vector $\vec{d}$, y $\vec{F}$ es constante, entonces el trabajo realizado $\mathbb{W}=\vec{F}\cdot\vec{d}$
 
 Cuando $\Gamma$ no es una recta y $\vec{F}$ no es constante, se puede aproximar la curva $\Gamma$ por un número infinito de desplazamientos rectos:
-![[Pasted image 20250828113241.png#invert_B]]
+![Pasted image 20250828113241](img/Pasted%20image%2020250828113241.png#invert_b)
 
 luego, parametrizando la curva $\Gamma$ por $\vec{\gamma}:[a,b]\to \mathbb{R}^{n}$, si $f$ varía en un intervalo pequeño de tiempo $[t_{i},t_{i}+\Delta t]$, la partícula se moverá entre $\vec{\gamma}(t_{i})$ y $\vec{\gamma}(t_{i}+\Delta t)$ en un **desplazamiento vectorial** dado por:
 $$
@@ -365,7 +365,7 @@ $$
 
 
 ## Caso para Curvas Cerradas
-Dada $\vec{\alpha}:[a,b] \to \mathbb{R}^{n}$ una parametrización de $\Gamma$, la cual es una [[Curva cerrada|curva cerrada]]. 
+Dada $\vec{\alpha}:[a,b] \to \mathbb{R}^{n}$ una parametrización de $\Gamma$, la cual es una [curva cerrada](Curva%20cerrada.md). 
 Sean $a<c<b$, y $\vec{\beta}:[c,c+b-a]\to \mathbb{R}^{n}$ definida por:
 
 $$
@@ -404,7 +404,7 @@ $$
 Si se considera la situación de tener dos curvas distintas pero que ambas unen los puntos $(0,0)$ con $(1,1)$ en donde:
 $\Gamma_{1}$: La parte de la parábola $y=x^{2}$
 $\Gamma_{2}$: El segmento de recta que va desde $(0,0)\to(1,1)$
-![[Pasted image 20250814112231.png#invert_B]]
+![Pasted image 20250814112231](img/Pasted%20image%2020250814112231.png#invert_b)
 Considerando el campo vectorial $\vec{F}(x,y)=(x+y^{2},x^{2})$ y calcular: $\int_{\Gamma_{1}}\vec{F}d\vec{x}$ y $\int_{\Gamma_{2}}\vec{F}d\vec{x}$
 si se tienen las parametrizaciones
 $$
@@ -448,7 +448,7 @@ en este caso, a $f$ se le llama **potencial** de $\vec{F}$
 
 *def:* Dado conjunto $\Omega \subseteq \mathbb{R}^{n}$ abierto, $\Omega$ es un **conjunto conexo** si todos los puntos de $\Omega$ pueden unirse mediante una curva seccionalmente suave en $\Omega$.
 Gráficamente:
-![[Pasted image 20250815192136.png#invert_B]]
+![Pasted image 20250815192136](img/Pasted%20image%2020250815192136.png#invert_b)
 
 ### Teorema
 Si se tiene un campo vectorial $\vec{F}$ continuo en $\Omega$, y $\Omega$ es un conjunto conexo, entonces:
@@ -516,7 +516,7 @@ $$
 $$
 
 *Obs:* Intuitivamente, un dominio estrellado no tiene 'agujeros'. Graficamente:
-  ![[Pasted image 20250815201217.png]]
+  ![Pasted image 20250815201217](img/Pasted%20image%2020250815201217.png)
 
 ### Teorema: Lema de Poincaré
 Dado un conjunto $\Omega \subseteq \mathbb{R}^{n}$ abierto y estrellado y sea un campo vectorial $\vec{F}:\Omega\to \mathbb{R}^{n}$ de clase $\mathcal{C}^{1}$ tal que $\forall x \in \Omega,\vec{F'(x)}$ es simétrico, entonces $\vec{F}$ es conservativo.
@@ -524,11 +524,11 @@ Dado un conjunto $\Omega \subseteq \mathbb{R}^{n}$ abierto y estrellado y sea un
 
 ## Simplemente Conexo
 Otra forma de definir conjuntos sin agujeros en $\mathbb{R}^{2}$ es considerar que el conjunto $\Omega$ es **simplemente conexo**. Para ello, se considera una curva de jordan $\Gamma \in \mathbb{R}^{2}$ divide a $\mathbb{R}^{2}\setminus \Gamma$ en dos dominios con frontera común $\Gamma$, la región interior a $\Gamma$ y la región exterior a $\Gamma$. Gráficamente:
-![[Pasted image 20250815201806.png]]
+![Pasted image 20250815201806](img/Pasted%20image%2020250815201806.png)
 
 *def:* Un conjunto abierto y conexo, se llama simplemente conexo si,
 para cada curva de jordan $\Gamma \in \Omega$, la región interior a $\Gamma$ también está contenida en el conjunto $\Omega$. Gráficamente:
-![[Pasted image 20250815201955.png]]
+![Pasted image 20250815201955](img/Pasted%20image%2020250815201955.png)
 
 ### Teorema
 Dado un conjunto $\Omega \subseteq \mathbb{R}^{n}$ simplemente conexo y $\vec{F}:\Omega\to \mathbb{R}^{n}$ es de clase $\mathcal{C}^{1}$ tal que:
@@ -667,7 +667,7 @@ fin de curvas
 
 def básica de superficie:
 ## Superficie
-Una superficie es el lugar geométrico de un punto que se mueve en $\mathbb{R}^{3}$ con dos [[Grado de Libertad|grados de libertad]].
+Una superficie es el lugar geométrico de un punto que se mueve en $\mathbb{R}^{3}$ con dos [grados de libertad](../Grado%20de%20Libertad.md).
 
 Hay tres métodos para representar una superficie:
 1. Representación Implícita

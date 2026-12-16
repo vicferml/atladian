@@ -95,17 +95,17 @@ Una forma de arreglarlo es agregar más resolución (mayor cantidad de triángul
 
 También se puede agregar el supersampling, en donde se toma (en vez de un punto) se muestrean más puntos y el color final es el promedio de los colores que se detectan para los puntos
 
-![[Pasted image 20260331093739.png]]
+![Pasted image 20260331093739](img/Pasted%20image%2020260331093739.png)
 
 . Esto permite tener una mayor precisión pues puede ser más representativo del color que debería tomar el píxel.
-![[Pasted image 20260331093706.png]]
+![Pasted image 20260331093706](img/Pasted%20image%2020260331093706.png)
 luego, la parte 'escalonada' se vé mas suave o difuminada.
 
 ## Pixel Processing
 
 Ya se tiene la información del elemento: color, textura, material, etc. Y falta decidir el color que le corresponde a cada píxel. Se usa la interpolación con coordenadas baricéntricas, en donde si un píxel se encuentra más cerca de un vértice de un cierto color, este tendrá preponderancia en la contribución del color.
 
-![[Pasted image 20260331094530.png]]
+![Pasted image 20260331094530](img/Pasted%20image%2020260331094530.png)
 
 
 

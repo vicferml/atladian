@@ -3,4 +3,4 @@
 
 
 # Definición
-El universo local es la unión del sistema con el [[Medio|medio]]. Por construcción, es un [[Sistema|sistema]].
+El universo local es la unión del sistema con el [medio](Medio.md). Por construcción, es un [sistema](Sistema.md).

@@ -9,7 +9,7 @@ $$
 $$
 
 ##### a)
-Se tiene una [[Ecuaciones de Recurencia#Recurrencia Lineal|recurrencia lineal]]. Entonces, se reemplaza $T(n)=\lambda^{n}$:
+Se tiene una [recurrencia lineal](Ecuaciones%20de%20Recurencia.md#recurrencia-lineal). Entonces, se reemplaza $T(n)=\lambda^{n}$:
 $$
 \begin{align}
  & \lambda^{n}=3\lambda^{n-1}+4\lambda^{n-2} & \iff \\

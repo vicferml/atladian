@@ -23,7 +23,7 @@ En general, el estudio lingüístico tiene 5 niveles:
 - Sintaxis
 - Semántica
 - Pragmática: frases, intenciones, etc.
-![[Pasted image 20260811210511.png]]
+![Pasted image 20260811210511](img/Pasted%20image%2020260811210511.png)
 
 El lenguage es complejo pues requiere resolver ambigüedades de diferentes niveles (por ejemplo palabras con distintos significados) que requiere el reconocimiento del contexto y conocimiento de la cultura. Entender el lenguage requiere reconocer sarcasmo, ironía, humor y lenguage figurativo.
 
@@ -728,7 +728,7 @@ plt.xticks(rotation=45)
 plt.show()
 ```
 
-![[Aux_2_BoW_Analisis_Sentimientoipynb_3_0.png]]
+![Aux_2_BoW_Analisis_Sentimientoipynb_3_0](img/Aux_2_BoW_Analisis_Sentimientoipynb_3_0.png)
 
 ### 1.2 TF-IDF (Term Frequency - Inverse Document Frequency)
 
@@ -766,7 +766,7 @@ plt.xticks(rotation=45)
 plt.show()
 ```
 
-![[Aux_2_BoW_Analisis_Sentimientoipynb_5_0.png]]
+![Aux_2_BoW_Analisis_Sentimientoipynb_5_0](img/Aux_2_BoW_Analisis_Sentimientoipynb_5_0.png)
 
 > [!NOTE]
 > Nota cómo en TF-IDF la palabra **"los"** recibe un peso menor comparado con BoW, porque aparece en todos los documentos, mientras que palabras más únicas como **"gatos"** o **"encantan"** reciben un peso proporcionalmente mayor.
@@ -972,7 +972,7 @@ plt.tight_layout()
 plt.show()
 ```
 
-![[Aux_2_BoW_Analisis_Sentimientoipynb_18_0.png]]
+![Aux_2_BoW_Analisis_Sentimientoipynb_18_0](img/Aux_2_BoW_Analisis_Sentimientoipynb_18_0.png)
 
 
 ### 3.4 Interpretación: ¿Qué palabras son más importantes para cada sentimiento?
@@ -1024,7 +1024,7 @@ for _i, _class_label in enumerate(_class_labels):
 plt.show()
 ```
 
-![[Aux_2_BoW_Analisis_Sentimientoipynb_20_0.png]]
+![Aux_2_BoW_Analisis_Sentimientoipynb_20_0](img/Aux_2_BoW_Analisis_Sentimientoipynb_20_0.png)
 
 # Auxiliar 3: Clasificación de texto con Regresión Logística
 
@@ -1139,7 +1139,7 @@ ax.legend()
 plt.show()
 ```
 
-![[Aux_3_Regresion_Logistica_6_0.png]]
+![Aux_3_Regresion_Logistica_6_0](img/Aux_3_Regresion_Logistica_6_0.png)
 
 en donde -inf, +inf se pasa a 0,1.
 
@@ -1214,7 +1214,7 @@ ax_loss.grid(True, linestyle='--', alpha=0.6)
 plt.show()
 ```
 
-![[Aux_3_Regresion_Logistica_10_0.png]]
+![Aux_3_Regresion_Logistica_10_0](img/Aux_3_Regresion_Logistica_10_0.png)
 
 ¿Cómo saber en qué punto parar?
 Pues los datos de test en este gráfico paran de mejorar significativamente.
@@ -1253,7 +1253,7 @@ plt.show()
     weighted avg       0.72      0.71      0.71      1800
     
 
-![[Aux_3_Regresion_Logistica_13_1.png]]
+![Aux_3_Regresion_Logistica_13_1](img/Aux_3_Regresion_Logistica_13_1.png)
 
 
 ## 5. Interpretación: ¿Qué aprendió el modelo?
@@ -1298,7 +1298,7 @@ ax_coef.grid(axis='x', linestyle='--', alpha=0.5)
 plt.show()
 ```
 
-![[Aux_3_Regresion_Logistica_15_0.png]]
+![Aux_3_Regresion_Logistica_15_0](img/Aux_3_Regresion_Logistica_15_0.png)
 
 
 Vemos cómo las palabras con mayor peso positivo están claramente ligadas a insultos y lenguaje tóxico, y las negativas a temas misceláneos u opiniones que típicamente no contienen discurso de odio.

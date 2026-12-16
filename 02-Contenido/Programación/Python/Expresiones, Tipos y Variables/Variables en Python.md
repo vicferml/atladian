@@ -54,7 +54,7 @@ primero se reemplazan los valores de 'largo' y 'ancho', luego se evalúa la expr
 
 # Alcance en Python
 
-Se tienen distintos alcances de [[Variables|variables]], y en python:
+Se tienen distintos alcances de [variables](../../Variables.md), y en python:
 
 ```py
 x = 25

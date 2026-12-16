@@ -429,11 +429,11 @@ en donde los métodos definidos con `def` definen las operaciones que promete of
 
 ---
 Para representar las interfaces, se utiliza UML
-![[Pasted image 20260829150309.png]]
+![Pasted image 20260829150309](img/Pasted%20image%2020260829150309.png)
 https://www.visual-paradigm.com/guide/uml-unified-modeling-language/uml-class-diagram-tutorial/
 
 En el ejemplo de la cuenta:
-![[Pasted image 20260829152939.png]]
+![Pasted image 20260829152939](img/Pasted%20image%2020260829152939.png)
 que se traduce
 ~~~Scala
 class SimpleAccount(
@@ -547,9 +547,9 @@ class Dog(val name: String) extends Animal:
 	val dog2: Animal = new Dog("Bond")
 	dog2.talk()
 ~~~
-![[Pasted image 20260829152730.png]]
+![Pasted image 20260829152730](img/Pasted%20image%2020260829152730.png)
 en donde `dog1` y `dog2` tienen la misma implementación. Y visualizando en diagrama UML:
-![[Pasted image 20260829152830.png]]
+![Pasted image 20260829152830](img/Pasted%20image%2020260829152830.png)
 
 
 
@@ -693,7 +693,7 @@ Un `trait` define un **contrato**: Este especifica el comportamiento de un objet
 - Regla práctica: Si múltiples clases deben acatar las mismas reglas pero implementarlas de formas distinta, se debe **extraer el comportamiento a un `trait`**.
 \* Scala permite implementación por defecto dentro de un `trait`, pero se van a limitar solo a interfaces puras.
 
-![[Pasted image 20260830203640.png]]
+![Pasted image 20260830203640](img/Pasted%20image%2020260830203640.png)
 
 De esta manera el código cliente y las implementaciones pueden probarse por separado y solo necesitan ponerse de acuerdo en la interfaz mediante el `trait`.
 
@@ -794,7 +794,7 @@ trait MutableList extends List:
 	def add(index: Int, value: Any): Unit
 ```
 en UML:
-![[Pasted image 20260831163821.png]]
+![Pasted image 20260831163821](img/Pasted%20image%2020260831163821.png)
 en donde la flecha denota una relación de generalización, apuntando desde la interfaz más específica a la más general.
 
 > Las interfaces definen **qué** puede hacer una lista. Para crear una lista, se necesita una clase.
@@ -975,7 +975,7 @@ class LinkedList extends AbstractMutableList:
 ```
 se sobrescribe **solo lo que cambia**, no es necesario sobrescribir `add(Any)` ni `addAll(Int, List[Any])`
 En UML:
-![[Pasted image 20260831172352.png]]
+![Pasted image 20260831172352](img/Pasted%20image%2020260831172352.png)
 en donde:
 - *cursiva indica "abstracto"*
 - Flecha continua: Herencia entre clases o entre traits
@@ -999,7 +999,7 @@ Cuando una clase A extiende una clase B:
 - A es **subtipo** de B, denotado $A<:B$
 Luego, la superclsae puede concentrar estado y comportamientos comunes que sus subclases reutilizarán.
 \* En lenguajes modernos de OOP, todas las clases derivan de una única clase raíz `Any`. Con herencia simple de clases, la jerarquía es un árbol.
-![[Pasted image 20260831170953.png]]
+![Pasted image 20260831170953](img/Pasted%20image%2020260831170953.png)
 
 ## Clase Abstracta vs Interfaz
 Una clase puramente abstracta (sin campos ni la implementación de los metodos) es similar a una interfaz, pero *no son equivlaentes*.
@@ -1056,27 +1056,27 @@ class PhDStudent(name: String,
 ```
 haciendo `new PhDStudent("Grace", 25, "ghop", "Entomology")`:
 Primero, se invoca el constructor de `PhDStudent`. Sin embargo, antes de ejecutar su propio cuerpo de inicialización, este identifica que depende del constructor de su superclase `Student` y delega la ejecución pasándole los parámetros correspondientes. A su vez, el constructor de `Student` no puede ejecutarse inmediatamente, pues depende del constructor de su superclase `AbstractPerson`, delegándole el control. Dado que `AbstractPerson` es la raíz de esta jerarquía, ejecuta su bloque de inicialización primario (por ejemplo, ejecutando `println("Creating a person...")`). Una vez que `AbstractPerson` finaliza, el control regresa a `Student`, el cual ejecuta su propio cuerpo (`println("Creating a Student...")`). Finalmente, el control regresa a `PhDStudent`, el cual concluye el proceso instanciando sus variables específicas y ejecutando su cuerpo (`println("Creating a PhD Student...")`).
-![[Pasted image 20260831174458.png]]
+![Pasted image 20260831174458](img/Pasted%20image%2020260831174458.png)
 
 Este comportamiento se mantiene idéntico si se invocan constructores auxiliares mediante `def this(...)`. El flujo siempre resuelve **hasta el constructor primario de la clase más alta** en la jerarquía antes de ejecutar el código concreto hacia abajo.
 
 Finalmente, se debe notar que **los constructores no se heredan**. Si una superclase define los constructores `Point()` y `Point(int x, int y)`, la subclase `ColorPoint` no hereda el constructor `new ColorPoint(1,2)` si no lo define explícitamente. Si la superclase carece de un constructor por defecto (no tiene parámetros), la subclase está obligada a invocar el constructor parametrizado explícitamente en su declaración de herencia.
 
 Por ejemplo,
-![[Pasted image 20260831174747.png]]
+![Pasted image 20260831174747](img/Pasted%20image%2020260831174747.png)
 - `new Point()` y `new Point(1, 2)` está bien pues ambos constructores están definidos.
 - `new ColorPoint()` también pues está el constructor por defecto.
 - `new ColorPoint(1, 2)` no compila pues el constructor no se hereda.
 Luego, para
-![[Pasted image 20260831175007.png]]
+![Pasted image 20260831175007](img/Pasted%20image%2020260831175007.png)
 - `new Point()` y `new Point(1, 2)` está bien pues ambos constructores están definidos.
 - `new ColorPoint()` no compila pues no hay constructor por defecto
 - `new ColorPoint(1, 2)` ahora si compila.
 Finalmente, se debe explicitar el constructor por defecto:
-![[Pasted image 20260831175138.png]]
+![Pasted image 20260831175138](img/Pasted%20image%2020260831175138.png)
 
 
 
-[[Sobrescritura, Sobrecarga y Búsqueda de Métodos]]
+[Sobrescritura, Sobrecarga y Búsqueda de Métodos](Sobrescritura%2C%20Sobrecarga%20y%20B%C3%BAsqueda%20de%20M%C3%A9todos.md)
 
-[[Encapsulamiento]]
+[Encapsulamiento](Encapsulamiento.md)

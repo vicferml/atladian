@@ -1,4 +1,4 @@
-[[Economía|Economía]]
+[Economía](../../A-Recursos/Imgs/Vects/Tags/Econom%C3%ADa.md)
 
 04/08, Clase 1: Introducción
 Se introduce el concepto de **escasez**: Los recursos son limitados.
@@ -73,13 +73,13 @@ Corresponde al valor de tomar la mejor oportunidad, al descartar las otras.
 **El costo de oportunidad entra en toda decisión.**
 Una forma de visualizar esto, se realiza al graficar los recursos y tabular la cantidad de producción de los recursos según la cantidad:
 Para el ejemplo de Eisenhauer,
-![[Pasted image 20251215172642.png]]
+![Pasted image 20251215172642](img/Pasted%20image%2020251215172642.png)
 Donde en la gráfica, la curva corresponde a la combinación de bienes y servicios que se pueden producir, si la cantidad de recursos se usan de forma eficiente. Esta curva corresponde a la **frontera de posibilidad de producción (FPP)**.
 
 * Si se está en un punto $C$ en la curva y se quieren producir más armas, por ejemplo, llegar hasta el punto $B$, la cantidad de recursos que disminuyen corresponden a el **costo de oportunidad**.
 * Si se está en el punto $C$ y se busca ir a un punto $D$ superior a la curva, esto no es posible y se atribuye a la **tecnología** presente: no es posible obtener esa cantidad de recursos con el actual contexto.
 * Un punto inferior $A$ a la curva corresponde a un **punto ineficiente**: no se están utilizando todos los recursos disponibles para producir el máximo.
-![[Pasted image 20251215172749.png]]
+![Pasted image 20251215172749](img/Pasted%20image%2020251215172749.png)
 ***La frontera de posibilidad de producción no varía con el precio de los recursos, ya que se está graficando sólamente la posible producción de recursos desde la tecnología que se posee.***
 
 ### La Mano Invisible

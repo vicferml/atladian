@@ -126,7 +126,7 @@ $$
 
 para alguna constante K y el término $n$ representa mezclar los resultados. Son $n$ operaciones pues se recorre la lista de tamaño $n$.
 \* Notar que las multiplicaciones por potencias de $x$ son solo realineaciones de los arreglos de coeficientes, de modo que son "gratis".
-Luego, por el [[2.2 Ecuaciones de Recurrencia#El Teorema Maestro|| teorema maestro]]: $p=4$, $q=2$, $r=1$ y resulta que el número de operaciones es
+Luego, por el [| teorema maestro](2.2%20Ecuaciones%20de%20Recurrencia.md#el-teorema-maestro): $p=4$, $q=2$, $r=1$ y resulta que el número de operaciones es
 $$
 T(n)=\Theta(n^2)
 $$

@@ -110,8 +110,8 @@ assert factorial(0) == 1
 assert factorial(4) == 24
 ```
 
-![[Pasted image 20260302180001.png]]
-![[Pasted image 20260302180113.png]]
+![Pasted image 20260302180001](img/Pasted%20image%2020260302180001.png)
+![Pasted image 20260302180113](img/Pasted%20image%2020260302180113.png)
 
 # Parámetros por Omisión
 Son parámetros entregados a las funciones que *toman un valor por defecto* en caso de que se invoque la función **sin asignarle un valor**. Y en caso de que se le entregue un valor al parámetro, se omite la asignación por omisión

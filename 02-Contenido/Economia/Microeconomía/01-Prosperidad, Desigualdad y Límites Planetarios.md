@@ -9,9 +9,9 @@ Con el transcurso de los siglos, el desarrollo económico y tecnológico ha perm
 
 # 1.2 Crecimiento Histórico de los Niveles de Vida
 
-A lo largo de la historia, los niveles de vida de la población han aumentado. Sin embargo, esta tendencia no ha ocurrido de manera uniforme entre los países, tanto en magnitud como en el momento en donde comenzó. Para comparar el nivel de vida en cada país, se utiliza el [[Producto Interno Bruto (PIB-GDP)]], este indicador mide el valor de los bienes y servicios producidos por una economía. Al tomar el PIB y dividirlo por la cantidad de población, se tiene el [[PIB per cápita]], lo que permite aproximar el nivel de vida promedio de sus habitantes y comparar los estándares de vida entre países. 
+A lo largo de la historia, los niveles de vida de la población han aumentado. Sin embargo, esta tendencia no ha ocurrido de manera uniforme entre los países, tanto en magnitud como en el momento en donde comenzó. Para comparar el nivel de vida en cada país, se utiliza el [Producto Interno Bruto (PIB-GDP)](Conceptos/Producto%20Interno%20Bruto%20%28PIB-GDP%29.md), este indicador mide el valor de los bienes y servicios producidos por una economía. Al tomar el PIB y dividirlo por la cantidad de población, se tiene el [[PIB per cápita]], lo que permite aproximar el nivel de vida promedio de sus habitantes y comparar los estándares de vida entre países. 
 
-![[historys-hockey-stick-worldwide-historical-gross-domestic-product-percapita-1990 1.png]]
+![historys-hockey-stick-worldwide-historical-gross-domestic-product-percapita-1990 1](img/historys-hockey-stick-worldwide-historical-gross-domestic-product-percapita-1990%201.png)
 *[^1]Fig 1.1* ^fig1-1
 
 Según la figura, el PIB per cápita permaneció relativamente estable hasta ciertos períodos de tiempo, en donde algunas economías comenzaron a experimentar un crecimiento acelerado:
@@ -21,12 +21,12 @@ Según la figura, el PIB per cápita permaneció relativamente estable hasta cie
 
 En algunas economías, particularmente China e India, las mejoras sustanciales en los niveles de vida comenzaron después de períodos marcados por el dominio colonial o la intervención de potencias europeas.
 
-La figura muestra que el crecimiento económico no ocurrió de manera uniforme entre paises. Comprender las diferencias del ritmo y causas, ha sido objeto de estudio de economistas. Entre los primeros pensadores que abordaron este tema, destaca [[Adam Smith]], considerado uno de los fundadores de la economía moderna, quien publicó en 1776 su obra *An Inquiry Into the Nature and Causes of the Wealth of Nations* (*La riqueza de las Naciones)*.
+La figura muestra que el crecimiento económico no ocurrió de manera uniforme entre paises. Comprender las diferencias del ritmo y causas, ha sido objeto de estudio de economistas. Entre los primeros pensadores que abordaron este tema, destaca [Adam Smith](Conceptos/Adam%20Smith.md), considerado uno de los fundadores de la economía moderna, quien publicó en 1776 su obra *An Inquiry Into the Nature and Causes of the Wealth of Nations* (*La riqueza de las Naciones)*.
 
 # 1.3 Cambio Climático
 Utilizar el PIB como medida del nivel de vida ignora la importancia del medioambiente para el bienestar presente y futuro.
 
-![[Pasted image 20260717172654.png]]*Fig. 1-2[^2]*
+![Pasted image 20260717172654](img/Pasted%20image%2020260717172654.png)*Fig. 1-2[^2]*
 
 Luego de mantenerse relativamente estables los niveles de $CO_{2}$ atmosféricos, durante los siglos XX y XXI se tiene un aumento en la cantidad y estos han traído cambios perceptibles en las temperaturas promedio.
 Se puede ver que los gráficos de PIB per cápita y el $CO_{2}$ atmosférico han aumentado en conjunto. También se tiene que, en promedio, los países más ricos tienen una mayor emisión de $CO_{2}$ per cápita.
@@ -35,14 +35,14 @@ Se puede ver que los gráficos de PIB per cápita y el $CO_{2}$ atmosférico han
 En la historia, antes de la tendencia al crecimiento de la riqueza global, algunas personas eran ricas para los estándares de sus días, pero la mayoría de las personas vivían en extrema pobreza. Esto es, personas que no pueden satisfacer sus necesidades básicas de: nutrición, refugio adecuadamente calefaccionado, acceso a electricidad (por lo tanto a luz en las noches) y acceso limitado a educación y salud.
 Inverso a la tendencia al crecimiento es el porcentaje de la población global que vive en extrema pobreza: 
 
-![[Pasted image 20260717174428.png]]*Fig. 1.3[^3]*
+![Pasted image 20260717174428](img/Pasted%20image%2020260717174428.png)*Fig. 1.3[^3]*
 
 Hace 1000 años la economía global era más plana: La diferencia de riqueza entre países era poca, en su lugar, había más diferencia de riqueza entre ricos y pobres dentro de una misma región o país.
 
-Los economistas miden precios usando el [[Purchasing Power Parity (PPP)]]. Con ello, se mide el ingreso de la población de los países tomando como referencia una ganancia y un gasto de 20$US para obtener una canasta básica. En un gráfico se tabula el ingreso promedio acumulado para toda la población mundial:
-![[Pasted image 20260720223951.png]]*Fig. 1.4[^4]*
+Los economistas miden precios usando el [Purchasing Power Parity (PPP)](Conceptos/Purchasing%20Power%20Parity%20%28PPP%29.md). Con ello, se mide el ingreso de la población de los países tomando como referencia una ganancia y un gasto de 20$US para obtener una canasta básica. En un gráfico se tabula el ingreso promedio acumulado para toda la población mundial:
+![Pasted image 20260720223951](img/Pasted%20image%2020260720223951.png)*Fig. 1.4[^4]*
 si bien la pobreza extrema se ha reducido, dentro de los países la desigualdad sigue existiendo y, de hecho, ha aumentado en las últimas décadas:
-![[figure-01-05.png]]*Fig. 1.5[^5]*
+![figure-01-05](img/figure-01-05.png)*Fig. 1.5[^5]*
 
 De la figura se observa que
 - En todos los países los ricos tienen mucho más que los pobres. Si se observa una proporción rico/pobre para cada país: En un país relativamente igualitario como Noruega, es de 66. Para USA es 244, Botswana 489, etc; Pero esta diferencia no era tan pronunciada en el 1980.
@@ -50,9 +50,9 @@ De la figura se observa que
 La gran diferencia de ingresos entre los países en la actualidad puede comenzar a explicar el crecimiento visto en la figura  [[#^fig1-1|1.1]]: Los países que comenzaron a crecer económicamente antes del 1900, como Japón, Inglaterra e Italia, corresponden a los países ricos del mundo y están en la zona más a la derecha de los ingresos promedio. Por otro lado, los que comenzaron a crecer más recientemente, están en la zona más igualitaria.
 
 # 1.5 La continua Revolución Tecnológica
-Para el contexto de economía, se va a utilizar el concepto de [[Tecnología|tecnología]] como un proceso que toma materiales y otros insumos (como trabajo de personas y máquinas) y entrega otros insumos.
+Para el contexto de economía, se va a utilizar el concepto de [tecnología](Tecnolog%C3%ADa.md) como un proceso que toma materiales y otros insumos (como trabajo de personas y máquinas) y entrega otros insumos.
 
-La [[Revolución Industrial]] trajo un importante número de avances científicos y tecnológicos que coincidieron con el crecimiento en el Reino Unido en la mitad del siglo XVIII. El progreso tecnológico introdujo avances en distintas industrias, y la producción en base a oficios que requerían habilidades manuales y conocimientos que se pasaban entre generaciones, quedaban obsoletas por nuevas tecnologías. El [[Progreso Tecnológicos]] revoluciona la producción en cuanto al tiempo que se requiere para producir un bien, que disminuye en cada generación.
+La [Revolución Industrial](Revoluci%C3%B3n%20Industrial.md) trajo un importante número de avances científicos y tecnológicos que coincidieron con el crecimiento en el Reino Unido en la mitad del siglo XVIII. El progreso tecnológico introdujo avances en distintas industrias, y la producción en base a oficios que requerían habilidades manuales y conocimientos que se pasaban entre generaciones, quedaban obsoletas por nuevas tecnologías. El [[Progreso Tecnológicos]] revoluciona la producción en cuanto al tiempo que se requiere para producir un bien, que disminuye en cada generación.
 
 David Landes escribió que la Revolución Industrial fue "una sucesión interrelacionada de cambios tecnológicos" que transformaron las sociedades en donde sucedieron y provocaron cambios en el estándar de vida de las personas.
 Algunas tecnologías pueden ser utilizadas en múltiples áreas, lo que trae aún más innovación. Estas impactan a más sociedades pues cambian el funcionamiento de la economía a gran escala como por ejemplo: la electricidad, el transporte, la comunicación digital y el procesamiento de la información.
@@ -60,10 +60,10 @@ Algunas tecnologías pueden ser utilizadas en múltiples áreas, lo que trae aú
 # 1.6 Función de Producción
 Para analizar la sección plana del crecimiento del PIB-per cápita ([[#^fig1-1|Fig. 1.1]]). Antes del 1800 la economía estaba basada en la agricultura. En 1798 Thomas Robert Malthus utilizó modelos simples para su análisis, con ello pronosticaba que no se puede aumentar el ingreso per cápita.
 
-El modelo consistía en una economía de agricultura que produce solo trigo y que necesitaba trabajo y tierra, o sea son los [[Factores de Producción|factores de producción]] (ignorando la necesidad de herramientas, maquinaria, etc.).
-Como la cantidad de terrenos es constante, si se aumenta el empleo de personas, se va a tener más trabajadores para el mismo terreno. Como consecuencia, la [[Producción Promedio|producción promedio]] de trigo por trabajador disminuirá, o sea la producción promedio del trabajo disminuye.
-Para diferentes valores de trabajadores y producción de trigo, se pueden tabular y graficar los valores, se obtiene la [[Función de Producción|función de producción]] de la forma:
-![[grainVSlabour.png]]
+El modelo consistía en una economía de agricultura que produce solo trigo y que necesitaba trabajo y tierra, o sea son los [factores de producción](Factores%20de%20Producci%C3%B3n.md) (ignorando la necesidad de herramientas, maquinaria, etc.).
+Como la cantidad de terrenos es constante, si se aumenta el empleo de personas, se va a tener más trabajadores para el mismo terreno. Como consecuencia, la [producción promedio](Producci%C3%B3n%20Promedio.md) de trigo por trabajador disminuirá, o sea la producción promedio del trabajo disminuye.
+Para diferentes valores de trabajadores y producción de trigo, se pueden tabular y graficar los valores, se obtiene la [función de producción](Funci%C3%B3n%20de%20Producci%C3%B3n.md) de la forma:
+![grainVSlabour](img/grainVSlabour.png)
 En este ejemplo hay dos entradas: trabajo y terreno. Fijando la cantidad de terreno y aumentar la cantidad de trabajadores disminuye la producción promedio por trabajador. Esto se puede visualizar en la pendiente entre dos puntos: Esta decrece a medida que se aumenta la cantidad de trabajadores. El gráfico refleja que:
 1. El trabajo combinado con terreno es productivo, y a medida que se aumenta la cantidad de trabajadores, se produce más trigo.
 2. Para una cantidad fija de terreno, aumentar la cantidad de trabajadores disminuye la producción promedio de ellos.

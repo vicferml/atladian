@@ -1,4 +1,4 @@
-[[Química]]
+[Química](../../../A-Recursos/Imgs/Vects/Tags/Qu%C3%ADmica.md)
 # Reacciones de Precipitación
 
 ## Soluciones

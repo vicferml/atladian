@@ -42,7 +42,7 @@ Cuando se tiene un `if` ocurre que:
 2. Si es que la condición se evalúa a `False`, *se ignora* todo el conjunto de instrucciones y, por lo tanto, se ejecuta la instrucción fuera del bloque condicional.
 
 gráficamente en un diagrama de flujo:
-![[Pasted image 20260302140637.png]]
+![Pasted image 20260302140637](img/Pasted%20image%2020260302140637.png)
 
 
 ## if-else
@@ -59,7 +59,7 @@ instrucciones #fuera del bloque condicional
 ```
 
 gráficamente:
-![[Pasted image 20260302141022.png]]
+![Pasted image 20260302141022](img/Pasted%20image%2020260302141022.png)
 
 ## elif
 `elif` es una abrevación de else-if
@@ -92,10 +92,10 @@ else:
 ```
 
 gráficamente, el flujo de comprobación es:
-![[Pasted image 20260302165428.png]]
+![Pasted image 20260302165428](img/Pasted%20image%2020260302165428.png)
 
 # Funciones Condicionales
-Las [[Funciones|funciones]] pueden contener condicionales dentro de sus instrucciones.
+Las [funciones](../Funciones.md) pueden contener condicionales dentro de sus instrucciones.
 Si una ramificación del código necesita retornar un determinado valor, entonces debe tener un `return` asociado.
 
 - Se deben identificar *todos los escenarios posibles* que puede devolver la función, dependiendo de los valores de entrada. Estos casos se deben testeer (de ser posible) según la receta de diseño.

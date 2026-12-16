@@ -30,7 +30,7 @@ Por ejemplo, para la cantidad de partículas en 1 centímetro cúbico de materia
 
 *Ejemplo: Rebote de pelota en superficie.*
 Se considera el estado inicial (punto desde donde se suelta) y final (punto máximo de altura luego de rebotar) de la situación.
-![[Pasted image 20250903170020.png]]
+![Pasted image 20250903170020](img/Pasted%20image%2020250903170020.png)
 1. Estado inicial: Evidentemente, la energía total del sistema corresponde a la energía potencial gravitatoria.
 2. Estado final: La energía del sistema ya no es tan evidente. Se tiene una energía potencial gravitatoria, pero hay una pérdida de ella debido a la menor altura que alcanza la pelota.
 Entonces, ***en dónde se encuentra esa diferencia de energía?***
@@ -165,7 +165,7 @@ El estado microscópico de un sistema corresponde a entregar todas las variables
 Permite ilustrar el concepto de **configuración** que corresponde a cada posible asignación de posición y de velocidad para cada una de las moléculas que compone el gas. Cada asignación que varíe en, a lo menos, un parámetro es una configuración diferente.
 *ej: vacantes*
 Las diferentes posicinoes vacantes en un sólido corresponden a una configuración diferente:
-![[Pasted image 20250904200054.png]]
+![Pasted image 20250904200054](img/Pasted%20image%2020250904200054.png)
 
 
 ### Macroestado
@@ -224,7 +224,7 @@ $$
 #### $\Omega$ en Sistema Continuo
 Lo anterior corresponde a un sistema discreto. Para un sistema continuo, se tendría para la partícula $x_{i}$ su i-ésima posición $p_{x_{i}}$, gráficamente:
 
-![[Pasted image 20250906124441.png]]
+![Pasted image 20250906124441](img/Pasted%20image%2020250906124441.png)
 
 cada curva tiene infinitos puntos, pero también tienen **medida**, la cual varía según se tenga una línea, una superficie o volumen:
 * Línea: tamaño $L$
@@ -250,7 +250,7 @@ Existen puntos de equilibrio:
 2. Inestables: Al perturbar ligeramente al sistema del punto de equilibrio, este se aleja de tal punto.
 3. Metaestables: Corresponde a un punto mínimo local, si hay una energía lo suficientemente grande $E_{activacion}$, el sistema se comienza a alejar del punto.
 
-![[Pasted image 20250906132904.png]]
+![Pasted image 20250906132904](img/Pasted%20image%2020250906132904.png)
 
 > Un equilibrio estable es constante en el tiempo. El sistema debe pasar por otros estados no estables para llegar a uno de equilibrio.
 
@@ -259,7 +259,7 @@ Existen puntos de equilibrio:
 ###### Sistema PVT
 Es un sistema que se describe con variables de presión $P$, volumen $V$ y  temperatura $T$.
 *Ejemplo: émbolo que separa dos gases*
-![[Pasted image 20250906214237.png]]
+![Pasted image 20250906214237](img/Pasted%20image%2020250906214237.png)
 En el sistema hay un equilibrio mecánico cuando los sistemas $A$ y $B$ tienen la misma presión 
 $$
 P_{A}=P_{B}=P
@@ -271,7 +271,7 @@ Ejs: Químico, electro y térmico.
 
 
 ##### Equilibrio Químico
-![[Pasted image 20250906214834.png]]
+![Pasted image 20250906214834](img/Pasted%20image%2020250906214834.png)
 Hay el mismo potencial químico en ambas especies.
 
 
@@ -279,10 +279,10 @@ Hay el mismo potencial químico en ambas especies.
 
 
 ##### Equilibrio Eléctrico
-![[Pasted image 20250906214657.png]]
+![Pasted image 20250906214657](img/Pasted%20image%2020250906214657.png)
 Los potenciales en el punto a son iguales $V_{A}=V_{B}=V$, así no hay flujo de cargas.
 ##### Equilibrio Térmico
-![[Pasted image 20250906214934.png]]
+![Pasted image 20250906214934](img/Pasted%20image%2020250906214934.png)
 Los sistemas $A$ y $B$ tienen en común su **temperatura** $T_{A}=T_{B}=T$
 ### Equilibrio Termodinámico
 Cuando se tienen equilibrios mecánico, químico, eléctrico y térmico, se dice que se tiene **equilibrio termodinámico**. 
@@ -290,7 +290,7 @@ Esto sólo se aplica a sistemas de nivel macro, ya que microscópicamente existe
 Por último, se vé que para un sistema macro en equilibrio termodinámico, este tendrá ciertas variables macro: volumen $V_{0}$, presión $P_{0}$, temperatura $T_{0}$ y estas, en el equilibrio, **no varían en el tiempo.** Y el sistema macro estará transicionando entre configuraciones (microestados) permanentemente.
 
 *Ejemplo: Sólido*
-![[Pasted image 20250906215604.png]]
+![Pasted image 20250906215604](img/Pasted%20image%2020250906215604.png)
 El sólido si bien está en equilibrio, las moléculas que lo componen están vibrando constantemente.
 
 
@@ -339,7 +339,7 @@ Se puede obtener la entropía absoluta de un sistema, pero se va a trabajar con 
 ##### Ejemplo: Entropía en Expansión de Gas Ideal:
 
 Para la expansión de un gas contenido en un solo contenedor a dos:
-![[Pasted image 20250815105607.png]]
+![Pasted image 20250815105607](img/Pasted%20image%2020250815105607.png)
 si se propone que, para 1 molécula, $\Omega_{1} \propto V$, así:
 $$
 \begin{align}
@@ -363,7 +363,7 @@ $$
 
 
 
-# [[Ligadura]]
+# [Ligadura](Ligadura.md)
 - Relajar una ligadura desencadena un proceso.
 - Casi todo proceso puede ser interpretado como **la relajación de una ligadura.**
 - Cuando se relaja una restricción **se están agregando posibles configuraciones del sistema.**
@@ -393,7 +393,7 @@ La entropía $S$ puede ser igual ($\Delta S=0$) si el proceso desencadenado es t
 
 > En un sistema aislado, un proceso es reversible si el sistema puede retornar por sí mismo al estado anterior.
 
-Para que un proceso sea reversible se requiere un proceso [[Proceso Isentrópico|isentrópico]], osea que la variación de entropía sea nula:
+Para que un proceso sea reversible se requiere un proceso [isentrópico](Proceso%20Isentr%C3%B3pico.md), osea que la variación de entropía sea nula:
 $$
 \Delta S=0
 $$
@@ -430,7 +430,7 @@ $$
 
 En el caso de un sistema no aislado, este interactúa con el medio. Y juntos conforman el universo local, el cual corresponde a un sistema aislado, gráficamente:
 
-![[Pasted image 20250819111513.png]]
+![Pasted image 20250819111513](img/Pasted%20image%2020250819111513.png)
 si el universo es un sistema aislado, se le aplica la segunda ley de la termodinámica: La entropía no decrece, entonces la entropía final del sistema es mayor o igual que el inicial:
 $$
 S_{U_{f}}\geq S_{U_{0}}
@@ -469,9 +469,9 @@ El problema al asignar estado final e inicial viene de que un sistema puede inte
 
 ## El Tiempo en Sistema Microscópico
 Para un sistema microscópico, se puede considerar un sistema microscópico aislado compuesto por una partícula gaseosa confinada en un contenedor dividido por un tabique en dos cámaras, teniendo así la expansión libre de la partícula en una de las dos cámaras:
-![[Pasted image 20250823132806.png]]
+![Pasted image 20250823132806](img/Pasted%20image%2020250823132806.png)
 El tabique actúa como una [[#Ligadura|ligadura]], y ,en un instante de tiempo, se **relaja** dicha ligadura provocando que la partícula pueda moverse libremente por todo el contenedor:
-![[Pasted image 20250823132943.png]]
+![Pasted image 20250823132943](img/Pasted%20image%2020250823132943.png)
 un observador de sólamente la última situación, no puede determinar cuál de las dos situaciones fue primero que la otra: Si comenzó en la derecha o la izquierda para moverse a la otra posición, así, para el observador: ***ambas situaciones son igual de posibles y entonces equiprobables*** con probabilidad $P=\frac{1}{2}$.
 
 ¿Se puede determinar el orden de las situaciones con las leyes de Newton? las leyes de newton establecen que:
@@ -510,10 +510,10 @@ por lo tanto las leyes de newton no distinguen entre futuro y pasado y son inver
 
 ## El Tiempo en Sistema Macroscópico
 Si se tiene la misma situación anterior pero con una mayor cantidad de partículas:
-![[Pasted image 20250823150156.png]]
+![Pasted image 20250823150156](img/Pasted%20image%2020250823150156.png)
 se muestran dos situaciones y se tiene una mayor intuición en cuanto a la temporalidad de sucesos: Se puede afirmar que la situación en donde las partículas están confinadas a la izquierda (luego de relajar la ligadura) es anterior a la situación en donde las partículas están repartidas por el contenedor.
 Considerando un gas con una cantidad de partículas de $\approx 10^{20}$:
-![[Pasted image 20250823150721.png]]
+![Pasted image 20250823150721](img/Pasted%20image%2020250823150721.png)
 se puede intuir que, luego de relajar la ligadura, el gas comenzará a expandirse por todo el contenedor. Así, es fácil decir cuál es el estado anterior y posterior del gas, ya que es muy poco probable que el gas se comprima de vuelta a la cámara en donde estaba confinado, por mucho tiempo que pase.
 Utilizando la física mecánica para la i-ésima partícula de las $N$ partículas que componen el gas, en la 2° Ley de Newton:
 $$
@@ -547,7 +547,7 @@ $$
 $$
 ## Omega como Medida Bidimensional
 Si se tiene una circunferencia 
-![[Pasted image 20250825162137.png]]
+![Pasted image 20250825162137](img/Pasted%20image%2020250825162137.png)
 donde $\Omega$ es el perímetro, entonces
 $$
 \Omega=2\pi R
@@ -590,7 +590,7 @@ Real -> No cuasiestático -> Irreversible
 
 Se va a llamar trabajo $\mathbb{W}$ al trabajo realizado por **el medio sobre el sistema**. Así, lo que entra al sistema es positivo, y se denota al trabajo realizado por el sistema como $\mathbb{W}'=-\mathbb{W}$
 Para un proceso muy próximo al otro (infinitesimalmente) se va a denotar con $w$ (minúscula)
-![[Pasted image 20250825163619.png]]
+![Pasted image 20250825163619](img/Pasted%20image%2020250825163619.png)
 se sabe ya que el trabajo está dado por:
 $$
 \mathbb{W}=\vec{F}·d\vec{s}
@@ -607,7 +607,7 @@ Deben estar en equilibrio el medio y el sistema ($P_{medio}=P_{sist}=P$) sino, n
 ## Trabajo Extendido
 Requiere especificar el camino $\mathcal{C}$ recorrido. En general, el trabajo realizado por un camino es diferente al realizado por otro camino distinto y no son conservativos (en general).
 > Un camino es sinónimo de curva y éstos representan a un proceso.
-![[Pasted image 20250825164353.png]]
+![Pasted image 20250825164353](img/Pasted%20image%2020250825164353.png)
 entonces:
 $$
 \mathbb{W}_{\mathcal{C}}=\int_{i}^{f}-PdV,\ \mathbb{W}_{\mathcal{C}'}=\int_{i}^{f}-PdV
@@ -616,7 +616,7 @@ $$
 
 ##### Ejemplo: Ciclo Cuadrado
 Cuál es el $\mathbb{W}$?
-![[Pasted image 20250825164910.png]]
+![Pasted image 20250825164910](img/Pasted%20image%2020250825164910.png)
 *obs:* Proceso en donde no varía presión: Expansión/Compresión isobárica.
 1. Construir tabla de vértices (columnas = variables, filas = puntos del gráfico).
 2. Ingresar datos en celda correspondiente.
@@ -725,7 +725,7 @@ Se origina en la interacción de las moléculas en la superficie de un líquido:
 > Es necesario realizar un trabajo para inflar una burbuja de jabón 
 
 Si se tiene una superficie un poco profunda y abierta en uno de sus lados, se puede ampliar la superficie del líquido:
-![[Pasted image 20250825174650.png]]
+![Pasted image 20250825174650](img/Pasted%20image%2020250825174650.png)
 Si se busca aumentar el área:
 $$
 dA=2L\ dx

@@ -11,7 +11,7 @@ $$
  & T(1)=3
 \end{align}
 $$
-es similar a [[Aux3#a)]]
+es similar a [Aux3](Aux3.md#a%29)
 
 ## b.
 $$
@@ -68,7 +68,7 @@ $$
 \end{align}
 $$
 la secuencia es $0,1,1,0,-1,-1,0,1,1,\dots$ o sea se tiene un comportamiento *periódico u oscilatorio*.
-\* Esto viene de resolver la ecuación con el polinomio característico haciendo $f(n)=\lambda^{n}$ como en [[Aux3#a)]]
+\* Esto viene de resolver la ecuación con el polinomio característico haciendo $f(n)=\lambda^{n}$ como en [Aux3](Aux3.md#a%29)
 ___
 
 ##### a)
@@ -89,7 +89,7 @@ $$
 luego, tiene complejidad del orden de $O(2^{n})$
 
 ##### b)
-Estrategia de tabulación es la [[Diseño de Algoritmos#Programación Dinámica|programación dinámica]].
+Estrategia de tabulación es la [programación dinámica](../Dise%C3%B1o%20de%20Algoritmos.md#programaci%C3%B3n-din%C3%A1mica).
 en pseudocódigo:
 ```
 se def t(n) nueva:
@@ -114,10 +114,10 @@ def t(n):
 usando esta forma de resolución se tiene una complejidad de orden lineal: $\Theta(n)$ pues un caso se resuelve una única vez, y si se tienen $n$ llamadas, se resuelve sólo una vez cada una.
 
 ##### c)
-Se desarrolla analíticamente haciendo el cambio de variable usual para recurrencia homogénea de coeficientes constantes: $T(n)=\lambda^{n}$ igual que en [[Aux3#a)]].
+Se desarrolla analíticamente haciendo el cambio de variable usual para recurrencia homogénea de coeficientes constantes: $T(n)=\lambda^{n}$ igual que en [Aux3](Aux3.md#a%29).
 
 # P3
-Se tiene algo similar a [[Tarea 3]]. La diferencia es que se descarta el tramo en donde se encuentre el número mayor.
+Se tiene algo similar a [Tarea 3](Tarea%203.md). La diferencia es que se descarta el tramo en donde se encuentre el número mayor.
 
 Para justificar la complejidad del orden $\Theta(\log n)$:
 Utilizando el teorema maestro, para tener una complejidad de $\Theta(\log n)$ se debe tener que $r=0$ entonces no debe tener término 'extra', o sea se requiere que el algoritmo sea de la forma:

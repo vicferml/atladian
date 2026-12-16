@@ -43,9 +43,9 @@ L = lista(7, lista(4, lista(25, lista(2, listaVacia))))
 ```
 en donde `listaVacia` es equivalente a `None`, entonces también se puede reemplazar.
 
-![[Pasted image 20260304122348.png]]
+![Pasted image 20260304122348](img/Pasted%20image%2020260304122348.png)
 que también se puede visualizar de forma simplificada como *una lista de nodos*, todos unidos entre sí:
-![[Pasted image 20260304122456.png]]
+![Pasted image 20260304122456](img/Pasted%20image%2020260304122456.png)
 
 # Módulo Lista
 Por comodidad, se encapsula la creación de listas como estructuras en un módulo, incluyendo funciones típicas de ellas:

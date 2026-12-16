@@ -5,7 +5,7 @@ Hay módulos que vienen disponibles para usar con python o se pueden crear módu
 
 Para agregar un módulo a un programa se usa la palabra reservada `import`.
 
-\* Listado de funciones siempre disponibles: [[Funciones en Python]]
+\* Listado de funciones siempre disponibles: [Funciones en Python](Funciones%20en%20Python.md)
 
 ## Uso de Módulos
 ### Agregar Módulo

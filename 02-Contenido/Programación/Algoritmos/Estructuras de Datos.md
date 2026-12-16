@@ -32,21 +32,21 @@ class Nodo:
 
 El método `__init__` instancia un nodo de tal forma que asigna los parámetros iniciados y, por defecto en la definición de la clase, se indica `None` como asignación en el campo siguiente, creando un nodo aislado.
 
-![[nodo.svg]]
+![nodo](img/nodo.svg)
 El nodo es la figura completa, el campo izquierdo es la información del elemento y el campo derecho es *el puntero hacia el siguiente nodo*.
 ## Lista Enlazada
 
 Una lista enlazada puede comenzar directamente con un nodo o con un nodo *sin información* conocido como **nodo cabecera**, el cual solamente contiene el puntero al primer elemento. Este nodo es útil para simplificar funcionalidades para las listas enlazadas.
 > Para acceder a la lista es necesario tener la información del nodo cabecera.
 
-![[linkedList-Gral3.svg]]
+![linkedList-Gral3](img/linkedList-Gral3.svg)
 
 Luego, una lista enlazada corresponde a almacenar en una sola entidad *nodos anidados*. Entonces, para crear una lista, se crean clases recursivamente:
 ```py
 primero = Nodo(42, Nodo(65, Nodo(13, Nodo(44))))
 ```
 Si se instancia un nodo solamente con información pero sin un nodo siguiente, se termina la lista enlazada.
-![[Pasted image 20260501114951.png]]
+![Pasted image 20260501114951](img/Pasted%20image%2020260501114951.png)
 
 Para recorrer la lista creada, se puede utilizar un ciclo `while` y almacenando el campo `sgte` del primero en una variable $p$, se puede acceder a los siguientes nodos si en cada iteración la variable $p$ se cambia por su mismo campo siguiente:
 ```py
@@ -88,7 +88,7 @@ def insertar_al_inicio(self,info):
 ```
 se actualiza el campo `sgte` del nodo de cabecera, pues el nodo creado será el nuevo primer nodo, para el cual su propio campo `sgte` apunta al que es el primer nodo antes de que se ejecute la función.
 
-![[linkedList-addFirst.svg]]
+![linkedList-addFirst](img/linkedList-addFirst.svg)
 
 #### Agregar nodo después de otro
 Definiendo como $p$ al nodo anterior al que se insertará:
@@ -101,7 +101,7 @@ def insertar_despues_de(self,p,info):
 ```
 
 
-![[linkedList-addNew.svg]]
+![linkedList-addNew](img/linkedList-addNew.svg)
 
 #### Eliminar nodo al inicio
 1. Primero se debe verificar que el campo siguiente del nodo cabecera no sea `None` pues así, no se tiene nada para eliminar:
@@ -124,7 +124,7 @@ def eliminar_al_inicio(self):
 	assert (self.cabecera.sgte is not None)
 	self.cabecera.sgte = self.cabecera.sgte.sgte
 ```
-   ![[linkedList-deleteFirst.drawio.svg]]
+   ![linkedList-deleteFirst.drawio](img/linkedList-deleteFirst.drawio.svg)
 
 #### Eliminar siguiente de otro
 Definiendo $p$ como el nodo al que se le eliminará su nodo siguiente, se tienen:
@@ -193,7 +193,7 @@ print([x for x in L.valores()])   # Un array
 # Lista de Doble Enlace
 En las listas de un enlace, cuando se está en cierto nodo no es posible acceder a la información del nodo anterior. Para ello, se debiese siempre empezar a recorrer la lista desde el inicio hasta el nodo que se busca, por eso se introducen las listas de enlace doble.
 Las listas de enlace doble agregan un campo a los nodos que apunta hacia el nodo anterior a ellos.
-![[Pasted image 20260502135345.png]]
+![Pasted image 20260502135345](img/Pasted%20image%2020260502135345.png)
 Se tiene entonces una definición de la case `Nodo` con un campo adicional:
 ```py
 class Nodo:
@@ -204,7 +204,7 @@ class Nodo:
 ```
 
 Para el nodo de cabecera se agrega como campo `prev` el último nodo de la lista, y para este último, se elige como campo `sgte` la cabecera. Se tiene así una lista cíclica, aunque conceptualmente no lo es.
-![[Pasted image 20260502140138.png]]
+![Pasted image 20260502140138](img/Pasted%20image%2020260502140138.png)
 
 > Una lista de doble enlace vacía es aquella que su nodo cabecera tiene sus ambos enlaces `prev` y `sgte` apuntando hacia él mismo.
 
@@ -249,11 +249,11 @@ def eliminar(self,p):
 # Árboles Binarios
 Las listas son estructuras de datos lineales y tienen la limitación de que para acceder a los elementos, se debe pasar por todos los anteriores,
 Una alternativa es usar una estructura de forma jerárquica, formando gráficamente un árbol. Ahora, para cada nodo se pueden tener ambos enlaces apuntando a otros nodos y se les pone nombre jerárquico: De un nodo *padre* salen dos nodos *hijos*: izquierdo y derecho, que, a su vez, pueden ser padres de otros dos nodos.
-![[Pasted image 20260504084501.png]]
+![Pasted image 20260504084501](img/Pasted%20image%2020260504084501.png)
 > Cada nodo puede tener, a lo más, dos hijos.
 
 Los árboles binarios son similares a las listas de doble enlace, pero la diferencia es que la información (sus datos) son jerárquicos y los punteros de cada nodo pasan a ser `izq` y `der`. 
-![[Pasted image 20260504084521.png]]
+![Pasted image 20260504084521](img/Pasted%20image%2020260504084521.png)
 El nodo 'inicial' se llama *nodo raíz* y los circulares (incluyendo la raíz) se llaman *nodos internos*. Los cuadrados son nodos vacíos y se llaman *externos*.
 Así, la clase `Nodo` tiene otra implementación:
 ```py
@@ -424,5 +424,5 @@ $$
 esto en forma de pila indica que, luego de acumular números, estos se operan con el operador que se encuentre en un nodo.
 
 #### Recorrido no recursivo de un árbol binario
-Para pasar a una implementación iterativa, se debe pasar la recursividad a una forma compatible con hacer la [[1.2 Recursividad#Recursividad v/s Iteración|'traducción' a iteración]]:
+Para pasar a una implementación iterativa, se debe pasar la recursividad a una forma compatible con hacer la ['traducción' a iteración](1.2%20Recursividad.md#recursividad-v/s-iteraci%C3%B3n):
 Se pasa a forma *preorden*, en donde se hace push a la derecha primero y luego a la izquierda. Con ello se garantiza que el siguiente ciclo saque el elemento de la izquierda.
