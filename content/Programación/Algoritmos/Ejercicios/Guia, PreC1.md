@@ -89,7 +89,7 @@ $$
 luego, tiene complejidad del orden de $O(2^{n})$
 
 ##### b)
-Estrategia de tabulación es la [programación dinámica](Diseño%20de%20Algoritmos.md#programación-dinámica).
+Estrategia de tabulación es la [programación dinámica](../Dise%C3%B1o%20de%20Algoritmos.md#programación-dinámica).
 en pseudocódigo:
 ```
 se def t(n) nueva:

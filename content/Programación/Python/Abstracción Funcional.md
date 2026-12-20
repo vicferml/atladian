@@ -25,7 +25,7 @@ Dentro de una función que recibe dos números como parámetros se pueden inclui
 > La forma de generalizar la función es que reciba la función a invocar como parámetro.
 Así no se necesita un condicional para determinar qué hacer y la función general invocará solamente la función en su interior que se entregue como parámetro.
 
-![Pasted image 20260305120338](Pasted%20image%2020260305120338.png)
+![Pasted image 20260305120338](img/Pasted%20image%2020260305120338.png)
 
 luego, la función `operarNumerosGeneral()` se implementa de la forma:
 

@@ -306,7 +306,7 @@ L.dibujar()
 
 
     
-![svg](04_Estructuras_de_Datos_Elementales_25_0.svg)
+![svg](Recursos/04_Estructuras_de_Datos_Elementales_files/04_Estructuras_de_Datos_Elementales_25_0.svg)
     
 
 
@@ -322,7 +322,7 @@ L.dibujar()
 
 
     
-![svg](04_Estructuras_de_Datos_Elementales_26_1.svg)
+![svg](Recursos/04_Estructuras_de_Datos_Elementales_files/04_Estructuras_de_Datos_Elementales_26_1.svg)
     
 
 
@@ -338,7 +338,7 @@ L.dibujar()
 
 
     
-![svg](04_Estructuras_de_Datos_Elementales_27_1.svg)
+![svg](Recursos/04_Estructuras_de_Datos_Elementales_files/04_Estructuras_de_Datos_Elementales_27_1.svg)
     
 
 
@@ -354,7 +354,7 @@ L.dibujar()
 
 
     
-![svg](04_Estructuras_de_Datos_Elementales_28_1.svg)
+![svg](Recursos/04_Estructuras_de_Datos_Elementales_files/04_Estructuras_de_Datos_Elementales_28_1.svg)
     
 
 
@@ -597,7 +597,7 @@ L.dibujar()
 
 
     
-![svg](04_Estructuras_de_Datos_Elementales_45_1.svg)
+![svg](Recursos/04_Estructuras_de_Datos_Elementales_files/04_Estructuras_de_Datos_Elementales_45_1.svg)
     
 
 
@@ -614,7 +614,7 @@ L.dibujar()
 
 
     
-![svg](04_Estructuras_de_Datos_Elementales_46_1.svg)
+![svg](Recursos/04_Estructuras_de_Datos_Elementales_files/04_Estructuras_de_Datos_Elementales_46_1.svg)
     
 
 
@@ -790,7 +790,7 @@ AX3.dibujar()
 
 
     
-![svg](04_Estructuras_de_Datos_Elementales_56_0.svg)
+![svg](Recursos/04_Estructuras_de_Datos_Elementales_files/04_Estructuras_de_Datos_Elementales_56_0.svg)
     
 
 
@@ -971,7 +971,7 @@ a.dibujar()
 
 
     
-![svg](04_Estructuras_de_Datos_Elementales_67_0.svg)
+![svg](Recursos/04_Estructuras_de_Datos_Elementales_files/04_Estructuras_de_Datos_Elementales_67_0.svg)
     
 
 

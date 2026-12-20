@@ -105,7 +105,7 @@ OpenGL opera con **vértices e índices** que, a bajo nivel, la información de 
    
 Esta estructura se puede visualizar de la forma:
 
-![Pasted image 20260328125824](Pasted%20image%2020260328125824.png)
+![Pasted image 20260328125824](img/Pasted%20image%2020260328125824.png)
 y se puede observar que cada vértice tiene asociada información de su posición y color; Y, como es un arreglo de una dimensión, se debe saber la distancia entre vértices y, dentro de un vértice, entre su propia información (En el ejemplo: posición y color).
 
 ##### Implementación
@@ -331,7 +331,7 @@ Se van a usar *Numpy, Scipy y Networkx*.
 
 Un **pipeline** es la especificación de todos los *shaders* (en la práctica es la compilación de ellos) que se usarán para generar la imagen de un elemento. También se puede ver como *el orden* en que se ejecutan los programas necesarios para mostrar un modelo en pantalla.
 
-![Pasted image 20260325101717](Pasted%20image%2020260325101717.png)
+![Pasted image 20260325101717](img/Pasted%20image%2020260325101717.png)
 implementado de la forma:
 
 ```py
@@ -511,7 +511,7 @@ El modelo RGB se suele representa como un cubo, en donde cada vector de 3 dimens
 - El origen $(0,0,0)$ corresponde al negro.
 - El vector $(255,255,255)$ corresponde al blanco
 
-![Pasted image 20260317091310](Pasted%20image%2020260317091310.png)
+![Pasted image 20260317091310](img/Pasted%20image%2020260317091310.png)
 así, se tienen colores 'puros' en las esquinas.
 > Una imagen corresponde a una combinación de la contribución de los colores rojo, azul y verde.
 
@@ -536,7 +536,7 @@ El modelo HSV es un modelo interpretable usado usualmente en diseño y psicolog�
 2. **Saturation**: Intensidad del color señalado, codificado como la *distancia desde el centro hasta el arco*.
 3. **Value**: Señala el brillo, codificada como la *altura* del cono.
 
-![Pasted image 20260317091519](Pasted%20image%2020260317091519.png)
+![Pasted image 20260317091519](img/Pasted%20image%2020260317091519.png)
 
 ### Conversiones
 #### RGB a HSV
@@ -1079,7 +1079,7 @@ $$
 
 Donde $h$ es el tamaño del paso temporal y $t_{n+1}=t_{n}+h$. Esta fórmula proviene de la aproximación lineal de la serie de Taylor.
 Este modelo corresponde a una aproximación por piezas del camino. La idea es caminar por las tangentes de la curva y el tamaño de $h$ controla la precisión de la aproximación (o trayectoria del movimiento), de forma que un paso más pequeño está dado por un menor valor de $h$:
-![Pasted image 20260326093353](Pasted%20image%2020260326093353.png)
+![Pasted image 20260326093353](img/Pasted%20image%2020260326093353.png)
 desde abajo hacia arriba se incrementó la precisión al reducir el valor de $h$
 
 **La implementación** de un paso de Euler se reduce a:

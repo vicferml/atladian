@@ -1,4 +1,4 @@
-[Álgebra Lineal](Álgebra%20Lineal.md)
+[Álgebra Lineal](../../../tools/tags/%C3%81lgebra%20Lineal.md)
 ***def:*** Una matriz A de *m* filas y *n* columnas con coeficientes en el cuerpo $\mathbb{K}$ (de ahora en adelante será $\mathbb{R} \text{ o }\mathbb{C}$) es una **tabla** de doble entrada:
 $$
 A = \begin{pmatrix}
