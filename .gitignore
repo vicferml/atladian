@@ -1,16 +1,22 @@
 # Ignore all config by default
 .obsidian/*
 
-# but sync plugins: obsidian-git, latex-suite, tabout
+# enable plugins list (needed for plugins to activate)
+!.obsidian/community-plugins.json
+
+# sync plugins: obsidian-git, latex-suite, tabout
+!.obsidian/plugins/
+.obsidian/plugins/*
+
 !.obsidian/plugins/obsidian-git/
 !.obsidian/plugins/obsidian-latex-suite/
 !.obsidian/plugins/tabout/
 
-# Never sync secrets
+# Never sync plugin settings, secrets
 .obsidian/plugins/*/data.json
+# except Latex suite for snippets
+!.obsidian/plugins/obsidian-latex-suite/data.json
 
-# Keep workspace device-specific
-.obsidian/workspace.json
-.obsidian/workspace-mobile.json
-
-.trash
+# misc
+.trash/
+.DS_Store
