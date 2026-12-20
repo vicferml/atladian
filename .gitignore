@@ -1,3 +1,22 @@
-/.obsidian/workspace.json
-/.obsidian/plugins/obsidian-latex-suite/main.js
-/.obsidian/app.json
+# Ignore all config by default
+.obsidian/*
+
+# enable plugins list (needed for plugins to activate)
+!.obsidian/community-plugins.json
+
+# sync plugins: obsidian-git, latex-suite, tabout
+!.obsidian/plugins/
+.obsidian/plugins/*
+
+!.obsidian/plugins/obsidian-git/
+!.obsidian/plugins/obsidian-latex-suite/
+!.obsidian/plugins/tabout/
+
+# Never sync plugin settings, secrets
+.obsidian/plugins/*/data.json
+# except Latex suite for snippets
+!.obsidian/plugins/obsidian-latex-suite/data.json
+
+# misc
+.trash/
+.DS_Store

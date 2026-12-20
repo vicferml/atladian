@@ -7,6 +7,4 @@ Para la visualización de los apuntes, es recomendado utilizar Obsidian. Con ell
 Recomiendo el uso de las extensiones:
 - Latex Suite: Permite escribir fórmulas matemáticas y bloques de código rápidamente a través de snippets de texto que se reemplazan por el formato Markdown a utilizar.
 - Git: Para usar control de versión en los documentos.
-- Execute Code: Permite ejecutar bloques de código dentro de Obsidian.
-- Code Styler: Formato de los bloques de código
 - Tabout: Navegación más sencilla con teclado.

@@ -1,7 +1,5 @@
 [
   "obsidian-git",
-  "code-styler",
-  "execute-code",
-  "tabout",
-  "obsidian-latex-suite"
+  "obsidian-latex-suite",
+  "tabout"
 ]
