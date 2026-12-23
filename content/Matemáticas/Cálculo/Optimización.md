@@ -1,4 +1,4 @@
-[Cálculo](Cálculo.md)
+[Cálculo](../../../tools/tags/C%C3%A1lculo.md)
 
 Se busca el mín de f(x) s.a:
 	1. x está en Rd

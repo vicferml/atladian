@@ -2,7 +2,7 @@ Con las listas se pueden organizar datos de manera lineal, pero a veces se neces
 
 Un **árbol binario** es una *estructura recursiva*, ya que puede definirse de la forma:
 
-![Pasted image 20260304174026](Pasted%20image%2020260304174026.png)
+![Pasted image 20260304174026](img/Pasted%20image%2020260304174026.png)
 
 $$
 \text{ABB} = 
@@ -15,7 +15,7 @@ $$
 $$
 
 entonces un árbol contiene referencia a otros **dos** árboles binarios, que se les llama *izq* y *der* pues se refiere a un sub-árbol izquierdo y sub-árbol derecho en un diagrama:
-![Pasted image 20260304174711](Pasted%20image%2020260304174711.png)
+![Pasted image 20260304174711](img/Pasted%20image%2020260304174711.png)
 
 Al igual que las listas, los árboles son *estructuras*:
 ```py
@@ -29,7 +29,7 @@ arbolVacio = None
 ```
 
 - Al primer nodo de un ábol se denomina **raíz**: 
-  ![Pasted image 20260304175007](Pasted%20image%2020260304175007.png)
+  ![Pasted image 20260304175007](img/Pasted%20image%2020260304175007.png)
 
 - A los nodos que *ambos* sub-árboles (izquierdo y derecho) referencian a un `arbolVacio`, se les denomina **hojas**.
   \* En diagramas los nodos vacíos (`arbolVacio` o `None`) se indican como círculos o cuadrados negros, aunque no se suelen dibujar las referencias a árboles vacíos: Se asume que al no salir ninguna flecha de un sub-árbol, éste corresponde a un `arbolVacio`.
@@ -45,7 +45,7 @@ Las funciones básicas que se realizan sobre un árbol son:
 
 Los nodos se suelen de dibujar con esferas o cuadrados y las flechas que salen en su respectiva dirección representan la rama `izq` y `der`, como ejemplo:
 
-![Pasted image 20260304180642](Pasted%20image%2020260304180642.png)
+![Pasted image 20260304180642](img/Pasted%20image%2020260304180642.png)
 
 que, representado en código es:
 
@@ -254,7 +254,7 @@ El objetivo es **obtener un valor numérico final** después de evaluar el árbo
 
 ##### Ejemplo:
 La operación matemática $((26-(40+5))*2)$ se representa con el siguiente `AB-exp`:
-![Pasted image 20260304185514](Pasted%20image%2020260304185514.png)
+![Pasted image 20260304185514](img/Pasted%20image%2020260304185514.png)
 de la forma
 ```py
 ABexp = AB('*',
@@ -336,7 +336,7 @@ En este tipo de árboles:
 
 
 ##### Ejemplo
-![Pasted image 20260304191617](Pasted%20image%2020260304191617.png)
+![Pasted image 20260304191617](img/Pasted%20image%2020260304191617.png)
 de código:
 ```py
 ABB1 = AB(31,
@@ -515,7 +515,7 @@ Se recorre en el orden:
 
 > Útil para obtener los elementos de un `ABB` ordenados de menor a mayor.
 
-![Pasted image 20260304195513](Pasted%20image%2020260304195513.png)
+![Pasted image 20260304195513](img/Pasted%20image%2020260304195513.png)
 
 #### Imprimir elementos en Pre-orden
 
@@ -538,7 +538,7 @@ Se recorre en el orden:
 1. El nodo `D`
 2. Rama `izq`
 3. Rama `der`
-![Pasted image 20260304195553](Pasted%20image%2020260304195553.png)
+![Pasted image 20260304195553](img/Pasted%20image%2020260304195553.png)
 
 #### Imprimir elementos en In-orden
 
@@ -560,7 +560,7 @@ Se recorre en orden:
 1. Rama `izq`
 2. Rama `der`
 3. El nodo `D`
-![Pasted image 20260304195640](Pasted%20image%2020260304195640.png)
+![Pasted image 20260304195640](img/Pasted%20image%2020260304195640.png)
 
 #### Imprimir elementos en Post-Orden
 
@@ -623,7 +623,7 @@ Por ejemplo, para un árbol de canciones, se puede ordenar por nombre, artista o
 ##### Ejemplo: ABB de estructuras Canción
 En este caso el árbol está ordenado de acuerdo al nombre de las canciones:
 \* Los strings se comparan de forma *lexicográfica*, en donde: `'A' < 'Z' < 'a' < 'z'`
-![Pasted image 20260304201339](Pasted%20image%2020260304201339.png)
+![Pasted image 20260304201339](img/Pasted%20image%2020260304201339.png)
 
 ```py
 canciones = AB(imagine,

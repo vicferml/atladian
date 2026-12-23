@@ -1,10 +1,10 @@
 # P1
 Se van a desarmar las listas previas y cambiar los punteros para ir creando la lista final, de la forma:
-![aux4-p1a.drawio](aux4-p1a.drawio.png)
+![aux4-p1a.drawio](img/aux4-p1a.drawio.png)
 luego, en la primera iteración:
-![aux4-p1-1aIteracion.drawio](aux4-p1-1aIteracion.drawio.png)
+![aux4-p1-1aIteracion.drawio](img/aux4-p1-1aIteracion.drawio.png)
 y en la tercera iteración
-![aux4-p1a-iteracion2.drawio](aux4-p1a-iteracion2.drawio.png)
+![aux4-p1a-iteracion2.drawio](img/aux4-p1a-iteracion2.drawio.png)
 
 ```py
 def unir_listas(lista1, lista2):

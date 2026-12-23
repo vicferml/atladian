@@ -87,7 +87,7 @@ print(hipotenusa(3,4))
     5.0
 
 \* Se recomienda seguir la [[#^0deee8|Receta de Diseño]].
-Para crear una [función](Funciones.md) se usa la palabra reservada **def**, seguida del nombre que se le asignará a la función:
+Para crear una [función](../Funciones.md) se usa la palabra reservada **def**, seguida del nombre que se le asignará a la función:
 ```py
 def nombreDeFuncion(parametro1,parametro2):
 	#istruccion1

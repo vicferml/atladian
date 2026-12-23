@@ -199,7 +199,7 @@ $$
 \vec{F}_{c}=q_{0}\cdot  \vec{E}
 $$
 Gráficamente, se tiene la figura:
-![Pasted image 20250813194828](Pasted%20image%2020250813194828.png)
+![Pasted image 20250813194828](img/Pasted%20image%2020250813194828.png)
 
 Si el trabajo que ejerce una fuerza cualquiera se define como la fuerza multiplicada por el desplazamiento, es posible *encontrar el trabajo realizado por la fuerza de coulomb* ejercida sobre la carga de prueba. De la forma:
 $$
@@ -410,7 +410,7 @@ V(x,y,z)=\text{cte}
 $$
 al variar el valor de la constante, se obtiene una familia de puntos, que corresponden a la superficie equipotencial.
 Gráficamente:
-![Pasted image 20250816112536](Pasted%20image%2020250816112536.png)
+![Pasted image 20250816112536](img/Pasted%20image%2020250816112536.png)
 - Las superficies equipotenciales nunca se cruzan: En cada punto pasa solamente una superficie equipotencial.
 
 Si $dV=\nabla V\ d\vec{s}$, por la  [[#Relación campo electrostático y potencial|relación del campo eléctrico y del potencial]] ($\vec{E}=-\nabla V$), entonces:
@@ -583,7 +583,7 @@ $$
 ## Fuerza sobre un dipolo
 Si se tiene un dipolo en una región con un campo eléctrico, éste va a sentir una fuerza debido a la acción del campo eléctrico.
 Dado un dipolo con una carga $-q$ en el punto $P_{1}(x,y,z)$ y otra carga $+q$ en el punto $P_{2}(x+a_{x},y+a_{y},z+a_{z})$ unidos por el vector $\vec{a}=a_{x}\hat{u}_{x}+a_{y}\hat{u}_{y}+a_{z}\hat{u}_{z}$, siendo el momento del dipolo $\vec{p}=q\vec{a}$, gráficamente:
-![Pasted image 20250823093021](Pasted%20image%2020250823093021.png)
+![Pasted image 20250823093021](img/Pasted%20image%2020250823093021.png)
 Por la región del campo eléctrico, la energía potencial electrostática  será:
 $$
 U_{e}=qV(x+a_{x},y+a_{y},z+a_{z})-qV(x,y,z)
@@ -722,7 +722,7 @@ V(P)=\frac{1}{4\pi\mathcal{E}_{0}}\sum_{i=1}^{n}\frac{q_{i}}{r_{i}}
 $$
 donde un punto se está instalando en el infinito.
 $r$ es la distancia desde un origen $\mathcal{O}$ no necesariamente como punto medio entre las cargas, pero sí tiene que estar en el interior de la distribución de cargas.
-![Pasted image 20250826165655](Pasted%20image%2020250826165655.png)
+![Pasted image 20250826165655](img/Pasted%20image%2020250826165655.png)
 creando el ángulo $\theta_{i}$, se tiene entonces $r_{i}=r-d_{i}\cos \theta_{i}$, que viene de:
 $$
 
@@ -748,7 +748,7 @@ el primer término se denomina potencial de monopolo, y el segundo potencial de 
 La ley de gauss es una manera para obtener el campo eléctrico de manera fácil (si lo permite la simetría).
 Nace del concepto de flujo, denotado como $\Phi$, como por ejemplo, la cantidad de agua que pasa en una cañería; pero en este caso se considera el paso de las líneas de fuerza.
 El flujo obliga a tener una superficie por donde pasa, denotada por $\Sigma$ y se define una superficie infinitesimal $d\Sigma$
-![Pasted image 20250826170821](Pasted%20image%2020250826170821.png)
+![Pasted image 20250826170821](img/Pasted%20image%2020250826170821.png)
 ¿Cuánto flujo se tiene en la superficie infinitesimal $d\Sigma$?
 Se toma un 'trozo' de superficie infinitesimal $d\Sigma$ y el versor $\hat{u}_{n}$ normal a él.
 El flujo $\Phi$ es un escalar, que correponde a un campo que cruza la superficie, osea:
@@ -767,7 +767,7 @@ $$
 \vec{E}=\frac{1}{4\pi\mathcal{E}_{0}} \frac{q}{r^{2}}\hat{u}_{r}
 $$
 definiendo una superficie de la forma:
-![Pasted image 20250826171453](Pasted%20image%2020250826171453.png) ![Pasted image 20250826171517](Pasted%20image%2020250826171517.png)
+![Pasted image 20250826171453](img/Pasted%20image%2020250826171453.png) ![Pasted image 20250826171517](img/Pasted%20image%2020250826171517.png)
 luego, el flujo a través de la superficie es:
 $$
 \vec{E}\hat{u}_{r}d\Sigma=\frac{1}{4\pi\mathcal{E}_{0}} \frac{1}{r^{2}}\hat{u}_{r}\hat{u}_{n}d\Sigma
@@ -815,15 +815,15 @@ Clase 28/08
 La [[Ley de Snell]] se basa en la variación del campo eléctrico al enfrentarse a una superficie cargada. 
 
 Si se tiene una capa de cualquier material cargada con densidad de carga superficial $\sigma$, ésta tendrá emite campos eléctricos $\vec{E}_{1},\vec{E}_{2}$ superior e inferiormente:
-![Pasted image 20250828181539](Pasted%20image%2020250828181539.png)
+![Pasted image 20250828181539](img/Pasted%20image%2020250828181539.png)
 para analizar matemáticamente el comportamiento del campo eléctrico, se construye un rectángulo que cruza la capa:
-![Pasted image 20250828181947](Pasted%20image%2020250828181947.png)
+![Pasted image 20250828181947](img/Pasted%20image%2020250828181947.png)
 el campo electrostático es conservativo, osea cumple que:
 $$
 \oint_{\mathcal{C}}\vec{E}d\vec{s}=0
 $$
 lo que obliga a tener un camino cerrado $\mathcal{C}$, que va a estar dado por el recorrido que se hace con el rectángulo construido. Indicando los vértices:
-![Pasted image 20250828182151](Pasted%20image%2020250828182151.png)
+![Pasted image 20250828182151](img/Pasted%20image%2020250828182151.png)
 y sean:
 $$
 \begin{align}
@@ -858,7 +858,7 @@ Por lo tanto, la componente tangencial del campo eléctrico al cruzar una superf
 
 ### Componente Normal
 Dibujando un cilindro que cruza la superficie cargada, con los campos arbitrarios $\vec{E}_{1},\vec{E}_{2}$ generados por la superficie:
-![Pasted image 20250828183354](Pasted%20image%2020250828183354.png)
+![Pasted image 20250828183354](img/Pasted%20image%2020250828183354.png)
 por [[#Ley de Gauss]] se cumple que:
 $$
 ∯\vec{E}\hat{u}_{n}d\Sigma=\frac{Q_{enc}}{\mathcal{E}_{0}}
@@ -906,7 +906,7 @@ $$
 
 ## Propiedades
 1. La superficie del conductor es superficie equipotencial:
-   ![Pasted image 20250828190412](Pasted%20image%2020250828190412.png)
+   ![Pasted image 20250828190412](img/Pasted%20image%2020250828190412.png)
 
 *** 
 # Clase 02/09

@@ -27,7 +27,7 @@ No es posible convertir la totalidad de calor en trabajo, pues la temperatura es
 
 ### Funcionamiento Reversible:
 Si se tiene una máquina con una fuente térmica $T_{2}$ que transfiere un calor $Q$ a la máquina, y ella realiza un trabajo $\mathbb{W}'$
-![Pasted image 20251003201117](Pasted%20image%2020251003201117.png)
+![Pasted image 20251003201117](img/Pasted%20image%2020251003201117.png)
 
 Suponiendo un funcionamiento reversible:
 $$
@@ -72,7 +72,7 @@ El problema surge del hecho de que cerrar el ciclo requiere ceder la entropía (
 ## Límite de carnot $\eta_{\text{carnot}}$
 
 Considerando el caso de tener una fuente y sumidero térmicos y una máquina térmica de funcionamiento reversible:
-![Pasted image 20251003205626](Pasted%20image%2020251003205626.png)
+![Pasted image 20251003205626](img/Pasted%20image%2020251003205626.png)
 en donde la temperatura del sumidero $T_{1}$ es mayor a la de la fuente $T_{2}$: $T_{1}<T_{2}$ .
 Si la diferencia de energía para un ciclo es 0: 
 $$\Delta E_{\text{ciclo}}=0 \iff Q_{1}+Q_{2}+\mathbb{W}=0$$
@@ -165,7 +165,7 @@ El rendimiento y eficiencia son conceptos diferentes, así no necesariamente se 
 ## Bomba Térmica (o Bomba de Calor)
 
 Si se usa una máquina frigorífica para calentar, se cambia qué se busca maximizar.
-![Pasted image 20251003220845](Pasted%20image%2020251003220845.png)
+![Pasted image 20251003220845](img/Pasted%20image%2020251003220845.png)
 
 $Q_{2}'=Q_{2}$ es el que ingresa a la habitación de temperatura $T_{2}$, luego:
 $$
@@ -183,9 +183,9 @@ $$
 ## Ciclo de Carnot
 ### Ciclo de Carnot Genérico
 Para una fuente térmica $T_{2}$ y un sumidero $T_{1}$, en donde $T_{2}>T_{1}$: 
-![Pasted image 20251003223358](Pasted%20image%2020251003223358.png)
+![Pasted image 20251003223358](img/Pasted%20image%2020251003223358.png)
 si el sistema de interés es la máquina misma, se tiene el ciclo de carnot genérico e imponiendo un proceso reversible:
-![Pasted image 20251003223558](Pasted%20image%2020251003223558.png)
+![Pasted image 20251003223558](img/Pasted%20image%2020251003223558.png)
 La máquina realiza los siguientes procesos:
 1. Toma calor a $T_{2}$: Isoterma superior
 2. Enfría a $T_{1}$ (sin contacto con otros sistemas): Adiabática isentrópica.
@@ -220,7 +220,7 @@ Para minimizar $\Delta S_{\text{irr}}$ la máquina debe ser lo más cuasiestáti
 > En una máquina térmica hay flujo de entropía.
 
 Considerando el caso de una máquina eléctrica reversible: Se tienen dos fuentes de carga: 
-![Pasted image 20251003231418](Pasted%20image%2020251003231418.png)|
+![Pasted image 20251003231418](img/Pasted%20image%2020251003231418.png)|
 donde la ampolleta realiza un trabajo $\mathbb{W}'=-\mathbb{W}$.
 Entra energía $d\Theta \phi_{2}$ y 'bota' energía $d\Theta \phi_{1}$.
 Por conservación de energía:
@@ -235,7 +235,7 @@ para un enchufe: $\phi_{1}=0,\ \phi_{2}=220[V_{\text{RMS}}]$, entonces el rendim
 
 ## Modelo Chambadal-Navikov
 Si se considera la situación de tener una fuente térmica a temperatura $T_{2}$ y un sumidero térmico a $T_{1}$, y una máquina de la forma:
-![Pasted image 20251003232331](Pasted%20image%2020251003232331.png)
+![Pasted image 20251003232331](img/Pasted%20image%2020251003232331.png)
 Existe la situación en que la máquina esté a la misma temperatura $T_{2}$ de la fuente térmica, entonces no debiese haber flujo de calor $Q$.
 Pero la fuente térmica 'vé' una temperatura $T_{2}'$ un poco menor que la suya, siendo suficiente como para que exista un flujo de calor. En este caso, se considera un proceso *endorreversible* (casi reversible), entonces:
 $$
@@ -245,7 +245,7 @@ $$
 \end{align}
 $$
 Gráficamente, se tiene:
-![Pasted image 20251003233252](Pasted%20image%2020251003233252.png)
+![Pasted image 20251003233252](img/Pasted%20image%2020251003233252.png)
 1. La potencia es 0 cuando no hay rendimiento (No funciona la máquina).
 2. En $\eta_{\text{carnot}}$ el proceso es cuasiestático, entonces es muy lento. Por lo tanto, la potencia $P=0$
 
@@ -540,7 +540,7 @@ $$
 
 ### Caso: Proceso a Temperatura Constante
 Considerando el caso particular de un proceso a **temperatura constante**, se puede obtener su función de Helmholtz $F$:
-![Pasted image 20251012100820](Pasted%20image%2020251012100820.png)
+![Pasted image 20251012100820](img/Pasted%20image%2020251012100820.png)
 su disponibilidad es
 $$
 T'dS-dE-P'dV>0
@@ -820,7 +820,7 @@ Considerando la energía para gas ideal $E=\frac{r}{2}NkT;\ PV=NkT$. Si $H=E+PV$
 $$
 H=NkT\left( \frac{r}{2}+1 \right)
 $$
-![Pasted image 20251012171820](Pasted%20image%2020251012171820.png)
+![Pasted image 20251012171820](img/Pasted%20image%2020251012171820.png)
 
 1. Se tienen dos zonas:
    - La zona de enfriamiento (en gris): Gas se enfriará al realizar el proceso de expansión forzada
