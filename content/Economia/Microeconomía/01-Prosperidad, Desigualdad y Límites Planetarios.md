@@ -27,7 +27,9 @@ La figura muestra que el crecimiento económico no ocurrió de manera uniforme e
 # 1.3 Cambio Climático
 Utilizar el PIB como medida del nivel de vida ignora la importancia del medioambiente para el bienestar presente y futuro.
 
-![Pasted image 20260717172654](img/Pasted%20image%2020260717172654.png)*Fig. 1-2[^2]*
+![CO₂ atmosférico (ppm), 1000-2000](img/Pasted%20image%2020260717172654.png)
+
+<a id="fig1-2"></a>*Figura 1.2. CO₂ atmosférico y emisiones globales de CO₂, desde el año 1000.* Fuente: Friedlingstein et al. (2019); Tans y Keeling (2022)[^2]
 
 Luego de mantenerse relativamente estables los niveles de $CO_{2}$ atmosféricos, durante los siglos XX y XXI se tiene un aumento en la cantidad y estos han traído cambios perceptibles en las temperaturas promedio.
 Se puede ver que los gráficos de PIB per cápita y el $CO_{2}$ atmosférico han aumentado en conjunto. También se tiene que, en promedio, los países más ricos tienen una mayor emisión de $CO_{2}$ per cápita.
@@ -36,14 +38,21 @@ Se puede ver que los gráficos de PIB per cápita y el $CO_{2}$ atmosférico han
 En la historia, antes de la tendencia al crecimiento de la riqueza global, algunas personas eran ricas para los estándares de sus días, pero la mayoría de las personas vivían en extrema pobreza. Esto es, personas que no pueden satisfacer sus necesidades básicas de: nutrición, refugio adecuadamente calefaccionado, acceso a electricidad (por lo tanto a luz en las noches) y acceso limitado a educación y salud.
 Inverso a la tendencia al crecimiento es el porcentaje de la población global que vive en extrema pobreza: 
 
-![Pasted image 20260717174428](img/Pasted%20image%2020260717174428.png)*Fig. 1.3[^3]*
+![Población mundial en pobreza extrema, 1800-2000](img/Pasted%20image%2020260717174428.png)
+
+<a id="fig1-3"></a>*Figura 1.3. Porcentaje de la población mundial en pobreza extrema, 1820–2018.* Fuente: Moatsos (2021)[^3]
 
 Hace 1000 años la economía global era más plana: La diferencia de riqueza entre países era poca, en su lugar, había más diferencia de riqueza entre ricos y pobres dentro de una misma región o país.
 
 Los economistas miden precios usando el [Purchasing Power Parity (PPP)](Conceptos/Purchasing%20Power%20Parity%20(PPP).md). Con ello, se mide el ingreso de la población de los países tomando como referencia una ganancia y un gasto de 20$US para obtener una canasta básica. En un gráfico se tabula el ingreso promedio acumulado para toda la población mundial:
-![Pasted image 20260720223951](img/Pasted%20image%2020260720223951.png)*Fig. 1.4[^4]*
+![ingreso promedio diario por país, ordenado según la población mundial acumulada](img/Pasted%20image%2020260720223951.png)
+
+<a id="fig1-4"></a>*Figura 1.4. Ingreso promedio diario por país y participación acumulada de la población mundial (USD internacionales de 2011).* Fuente: Roser (2021); Banco Mundial (2022)[^4]
+
 si bien la pobreza extrema se ha reducido, dentro de los países la desigualdad sigue existiendo y, de hecho, ha aumentado en las últimas décadas:
-![figure-01-05](img/figure-01-05.png)*Fig. 1.5[^5]*
+![Distribución del Ingreso entre Países: 1980, 2020](img/figure-01-05.png)
+
+<a id="fig1-5"></a>*Figura 1.5. Distribución global del ingreso entre países (USD de 2021).* Fuente: GCIP (2015); Sutcliffe (2001)[^5]
 
 De la figura se observa que
 - En todos los países los ricos tienen mucho más que los pobres. Si se observa una proporción rico/pobre para cada país: En un país relativamente igualitario como Noruega, es de 66. Para USA es 244, Botswana 489, etc; Pero esta diferencia no era tan pronunciada en el 1980.
