@@ -11,8 +11,9 @@ Con el transcurso de los siglos, el desarrollo económico y tecnológico ha perm
 
 A lo largo de la historia, los niveles de vida de la población han aumentado. Sin embargo, esta tendencia no ha ocurrido de manera uniforme entre los países, tanto en magnitud como en el momento en donde comenzó. Para comparar el nivel de vida en cada país, se utiliza el [Producto Interno Bruto (PIB-GDP)](Conceptos/Producto%20Interno%20Bruto%20(PIB-GDP).md), este indicador mide el valor de los bienes y servicios producidos por una economía. Al tomar el PIB y dividirlo por la cantidad de población, se tiene el [[PIB per cápita]], lo que permite aproximar el nivel de vida promedio de sus habitantes y comparar los estándares de vida entre países. 
 
-![historys-hockey-stick-worldwide-historical-gross-domestic-product-percapita-1990 1](img/historys-hockey-stick-worldwide-historical-gross-domestic-product-percapita-1990%201.png)
-*[^1]Fig 1.1* ^fig1-1
+![Historia del PIB per cápita mundial, 1000-2000](img/historys-hockey-stick-worldwide-historical-gross-domestic-product-percapita-1990%201.png)
+
+<a id="fig1-1"></a>*Figura 1.1. PIB per cápita de seis países, 1000–2000.* Fuente: Broadberry (2021)[^1]
 
 Según la figura, el PIB per cápita permaneció relativamente estable hasta ciertos períodos de tiempo, en donde algunas economías comenzaron a experimentar un crecimiento acelerado:
 - Para Inglaterra el crecimiento fue mas 'suave', empezando alrededor del 1650.
@@ -47,7 +48,7 @@ si bien la pobreza extrema se ha reducido, dentro de los países la desigualdad 
 De la figura se observa que
 - En todos los países los ricos tienen mucho más que los pobres. Si se observa una proporción rico/pobre para cada país: En un país relativamente igualitario como Noruega, es de 66. Para USA es 244, Botswana 489, etc; Pero esta diferencia no era tan pronunciada en el 1980.
 - Hay una gran diferencia de ingresos entre países, como que en Noruega, el ingreso promedio es 7 veces la de Nigeria.
-La gran diferencia de ingresos entre los países en la actualidad puede comenzar a explicar el crecimiento visto en la figura  [[#^fig1-1|1.1]]: Los países que comenzaron a crecer económicamente antes del 1900, como Japón, Inglaterra e Italia, corresponden a los países ricos del mundo y están en la zona más a la derecha de los ingresos promedio. Por otro lado, los que comenzaron a crecer más recientemente, están en la zona más igualitaria.
+La gran diferencia de ingresos entre los países en la actualidad puede comenzar a explicar el crecimiento visto en la figura [1.1](#fig1-1) : Los países que comenzaron a crecer económicamente antes del 1900, como Japón, Inglaterra e Italia, corresponden a los países ricos del mundo y están en la zona más a la derecha de los ingresos promedio. Por otro lado, los que comenzaron a crecer más recientemente, están en la zona más igualitaria.
 
 # 1.5 La continua Revolución Tecnológica
 Para el contexto de economía, se va a utilizar el concepto de [tecnología](Tecnolog%C3%ADa.md) como un proceso que toma materiales y otros insumos (como trabajo de personas y máquinas) y entrega otros insumos.
@@ -58,7 +59,7 @@ David Landes escribió que la Revolución Industrial fue "una sucesión interrel
 Algunas tecnologías pueden ser utilizadas en múltiples áreas, lo que trae aún más innovación. Estas impactan a más sociedades pues cambian el funcionamiento de la economía a gran escala como por ejemplo: la electricidad, el transporte, la comunicación digital y el procesamiento de la información.
 
 # 1.6 Función de Producción
-Para analizar la sección plana del crecimiento del PIB-per cápita ([[#^fig1-1|Fig. 1.1]]). Antes del 1800 la economía estaba basada en la agricultura. En 1798 Thomas Robert Malthus utilizó modelos simples para su análisis, con ello pronosticaba que no se puede aumentar el ingreso per cápita.
+Para analizar la sección plana del crecimiento del PIB-per cápita ([Fig. 1.1](#fig1-1)). Antes del 1800 la economía estaba basada en la agricultura. En 1798 Thomas Robert Malthus utilizó modelos simples para su análisis, con ello pronosticaba que no se puede aumentar el ingreso per cápita.
 
 El modelo consistía en una economía de agricultura que produce solo trigo y que necesitaba trabajo y tierra, o sea son los [factores de producción](Factores%20de%20Producci%C3%B3n.md) (ignorando la necesidad de herramientas, maquinaria, etc.).
 Como la cantidad de terrenos es constante, si se aumenta el empleo de personas, se va a tener más trabajadores para el mismo terreno. Como consecuencia, la [producción promedio](Producci%C3%B3n%20Promedio.md) de trigo por trabajador disminuirá, o sea la producción promedio del trabajo disminuye.
@@ -71,6 +72,8 @@ En este ejemplo hay dos entradas: trabajo y terreno. Fijando la cantidad de terr
 Las suposiciones utilizadas en este modelo son posibles pues, por ejemplo, para el terreno utilizado, se puede suponer que los primeros terratenientes eligen las mejores tierras (más fértiles). Entonces no se modifica la cantidad de tierra al pasar las generaciones; Con respecto a ello, un trabajador puede tener mas de 1 hijo, entonces sí puede aumentar la cantidad de trabajadores.
 
 Finalmente, como disminuye la producción a mayor cantidad de trabajadores en la agricultura, la cantidad de trigo que cada persona consume (derivado de su ingreso, equivalente a su estándar de vida) disminuye.
+
+# Fuentes
 
 [^1]: Stephen Broadberry. 2021. ‘Accounting for the great divergence: recent findings from historical national accounting’.; [Total Economy Database](https://tinyco.re/1587851).; S. N. Broadberry, B. Campbell, A. Klein, M. Overton, and B. van Leeuwen, B. 2015. [_British Economic Growth, 1270–1870_](https://tinyco.re/6743321). Cambridge: Cambridge University Press.; S. Broadberry, H. Guan, and D. Li. 2018. [‘China, Europe and the Great Divergence: A Study in Historical National Accounting’](https://tinyco.re/9902110) _Journal of Economic History_ 78: pp. 955–1000.; J. P. Bassino, S. Broadberry, K. Fukao, B. Gupta, and M. Takashima, M. 2019. ‘Japan and the Great Divergence, 730–1874’ _Explorations in Economic History_ 72: pp. 1–22.; S. Broadberry, J. Custodis, and B. Gupta, B. 2015. [‘India and the Great Divergence: An Anglo-Indian Comparison of GDP per Capita, 1600–1871’](https://tinyco.re/3221560) _Explorations in Economic History_ 55: pp. 58–75.; P. Malanima. 2011. ‘The Long Decline of a Leading Economy: GDP in Central and Northern Italy, 1300–1913’. _European Review of Economic History_ 15: pp. 169–219.; S. Broadberry and L. Gardner. 2022. [‘Economic Growth in Sub-Saharan Africa, 1885–2008: Evidence From Eight Countries’](https://tinyco.re/8802100). _Explorations in Economic History_ 83: 101424.  
 	Note: The historical data is being improved continuously and the best data is provided in Figure 1.1 for the six countries shown. An alternative source of data is available for many more countries in the interactive chart.
